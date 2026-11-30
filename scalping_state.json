@@ -69,11 +69,11 @@
       "hardStopLoss": 159.811,
       "softStopLoss": 159.731,
       "softStopTriggeredTime": null,
-      "spikeAvoidanceCount": 0,
+      "spikeAvoidanceCount": 1,
       "pipsPnL": -7.9,
       "unrealizedPnL": -3950,
       "signalReason": "Volman Block Breakout (ビルドアップ下方ブレイク) (信頼度: 88%)",
-      "highestPriceSinceEntry": 159.727,
+      "highestPriceSinceEntry": 159.731,
       "lowestPriceSinceEntry": 159.595
     }
   ],
@@ -28312,6 +28312,6 @@
       "tradeId": "trade_1796024689576_pbhh"
     }
   ],
-  "lastUpdated": 1796030713587,
+  "lastUpdated": 1796031444759,
   "startedAt": 1791769904156
 }
