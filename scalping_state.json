@@ -27,9 +27,9 @@
   },
   "account": {
     "initialBalance": 1000000,
-    "balance": 1188450,
-    "equity": 1191700,
-    "freeMargin": 1111700,
+    "balance": 1193300,
+    "equity": 1190350,
+    "freeMargin": 1110350,
     "marginLevel": 9999,
     "currency": "JPY",
     "spreadPips": 0,
@@ -43,42 +43,58 @@
       "lots": 0.5,
       "entryPrice": 159.587,
       "entryTime": 1795995478398,
-      "currentPrice": 159.539,
+      "currentPrice": 159.533,
       "stopLoss": 159.487,
       "takeProfit": 159.767,
       "hardStopLoss": 159.407,
       "softStopLoss": 159.487,
       "softStopTriggeredTime": null,
       "spikeAvoidanceCount": 0,
-      "pipsPnL": -4.8,
-      "unrealizedPnL": -2400,
+      "pipsPnL": -5.4,
+      "unrealizedPnL": -2700,
       "signalReason": "Bob Volman 20EMA Pullback Breakout (押し目ブレイク) (信頼度: 90%)",
       "highestPriceSinceEntry": 159.657,
-      "lowestPriceSinceEntry": 159.519
+      "lowestPriceSinceEntry": 159.505
     },
     {
-      "id": "pos_1795997769807_mae",
+      "id": "pos_1795999727855_dmx",
+      "pair": "USDJPY",
+      "direction": "SELL",
+      "lots": 0.5,
+      "entryPrice": 159.528,
+      "entryTime": 1795999727855,
+      "currentPrice": 159.533,
+      "stopLoss": 159.628,
+      "takeProfit": 159.348,
+      "hardStopLoss": 159.708,
+      "softStopLoss": 159.628,
+      "softStopTriggeredTime": null,
+      "spikeAvoidanceCount": 0,
+      "pipsPnL": -0.5,
+      "unrealizedPnL": -250,
+      "signalReason": "Bob Volman 20EMA Pullback Breakout (戻り目ブレイク) (信頼度: 90%)",
+      "highestPriceSinceEntry": 159.538,
+      "lowestPriceSinceEntry": 159.528
+    }
+  ],
+  "tradeLogs": [
+    {
+      "id": "trade_1795999637339_8nmg",
       "pair": "USDJPY",
       "direction": "SELL",
       "lots": 0.5,
       "entryPrice": 159.652,
+      "exitPrice": 159.555,
       "entryTime": 1795997769807,
-      "currentPrice": 159.539,
-      "stopLoss": 159.56900000000002,
-      "takeProfit": 159.472,
-      "hardStopLoss": 159.832,
-      "softStopLoss": 159.752,
-      "softStopTriggeredTime": null,
-      "spikeAvoidanceCount": 0,
-      "pipsPnL": 11.3,
-      "unrealizedPnL": 5650,
-      "signalReason": "Volman Block Breakout (ビルドアップ下方ブレイク) (信頼度: 88%)",
-      "highestPriceSinceEntry": 159.652,
-      "lowestPriceSinceEntry": 159.519,
-      "trailingStop": 159.56900000000002
-    }
-  ],
-  "tradeLogs": [
+      "exitTime": 1795999637339,
+      "pipsGain": 9.7,
+      "realizedPnL": 4850,
+      "commissionFee": 399,
+      "netRealizedPnL": 4451,
+      "exitReason": "TRAILING_STOP",
+      "aiAnalysis": "【決済完了: TRAILING_STOP】保有時間 31分。損益: +9.7 pips (+4,850円 / XM手数料控除後: 4,451円)。",
+      "holdingDurationMinutes": 31
+    },
     {
       "id": "trade_1795997769806_27hw",
       "pair": "USDJPY",
@@ -27538,33 +27554,27 @@
     }
   ],
   "metrics": {
-    "totalTrades": 1637,
-    "wins": 944,
+    "totalTrades": 1638,
+    "wins": 945,
     "losses": 693,
     "winRate": 57.7,
     "profitFactor": 1.04,
-    "totalPipsWon": 8131.5,
+    "totalPipsWon": 8141.2,
     "totalPipsLost": 7942.7,
-    "netPips": 188.8,
-    "netProfit": 189000,
+    "netPips": 198.5,
+    "netProfit": 193850,
     "maxDrawdown": 252850,
-    "maxDrawdownPercent": 19.22,
+    "maxDrawdownPercent": 19.15,
     "averageWinPips": 8.6,
     "averageLossPips": 11.5,
     "riskRewardRatio": 0.75,
-    "expectancyPips": 0.09,
+    "expectancyPips": 0.1,
     "consecutiveWins": 0,
     "consecutiveLosses": 6,
     "maxConsecutiveWins": 10,
     "maxConsecutiveLosses": 9
   },
   "equityHistory": [
-    {
-      "timestamp": 1795492206253,
-      "equity": 1274850,
-      "balance": 1275700,
-      "tradeId": "trade_1795492206253_9mms"
-    },
     {
       "timestamp": 1795497256712,
       "equity": 1264600,
@@ -28158,8 +28168,14 @@
       "equity": 1191700,
       "balance": 1188450,
       "tradeId": "trade_1795997769806_27hw"
+    },
+    {
+      "timestamp": 1795999637339,
+      "equity": 1191850,
+      "balance": 1193300,
+      "tradeId": "trade_1795999637339_8nmg"
     }
   ],
-  "lastUpdated": 1795999067425,
+  "lastUpdated": 1795999803423,
   "startedAt": 1791769904156
 }
