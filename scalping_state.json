@@ -28,8 +28,8 @@
   "account": {
     "initialBalance": 1000000,
     "balance": 1251150,
-    "equity": 1258600,
-    "freeMargin": 1178600,
+    "equity": 1260100,
+    "freeMargin": 1180100,
     "marginLevel": 9999,
     "currency": "JPY",
     "spreadPips": 0,
@@ -43,18 +43,19 @@
       "lots": 0.5,
       "entryPrice": 160.772,
       "entryTime": 1796150249634,
-      "currentPrice": 160.835,
-      "stopLoss": 160.672,
+      "currentPrice": 160.85,
+      "stopLoss": 160.819,
       "takeProfit": 160.952,
       "hardStopLoss": 160.592,
       "softStopLoss": 160.672,
       "softStopTriggeredTime": null,
       "spikeAvoidanceCount": 0,
-      "pipsPnL": 6.3,
-      "unrealizedPnL": 3150,
+      "pipsPnL": 7.8,
+      "unrealizedPnL": 3900,
       "signalReason": "Bob Volman 20EMA Pullback Breakout (押し目ブレイク) (信頼度: 90%)",
-      "highestPriceSinceEntry": 160.851,
-      "lowestPriceSinceEntry": 160.734
+      "highestPriceSinceEntry": 160.869,
+      "lowestPriceSinceEntry": 160.734,
+      "trailingStop": 160.819
     },
     {
       "id": "pos_1796150747469_5tz",
@@ -63,19 +64,19 @@
       "lots": 0.5,
       "entryPrice": 160.749,
       "entryTime": 1796150747469,
-      "currentPrice": 160.835,
-      "stopLoss": 160.801,
+      "currentPrice": 160.85,
+      "stopLoss": 160.819,
       "takeProfit": 160.929,
       "hardStopLoss": 160.569,
       "softStopLoss": 160.649,
       "softStopTriggeredTime": null,
       "spikeAvoidanceCount": 0,
-      "pipsPnL": 8.6,
-      "unrealizedPnL": 4300,
+      "pipsPnL": 10.1,
+      "unrealizedPnL": 5050,
       "signalReason": "Bob Volman 20EMA Pullback Breakout (押し目ブレイク) (信頼度: 90%)",
-      "highestPriceSinceEntry": 160.851,
+      "highestPriceSinceEntry": 160.869,
       "lowestPriceSinceEntry": 160.749,
-      "trailingStop": 160.801
+      "trailingStop": 160.819
     }
   ],
   "tradeLogs": [
@@ -28942,6 +28943,6 @@
       "tradeId": "trade_1796150581296_8tur"
     }
   ],
-  "lastUpdated": 1796153191289,
+  "lastUpdated": 1796153930427,
   "startedAt": 1791769904156
 }
