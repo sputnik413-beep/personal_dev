@@ -28,8 +28,8 @@
   "account": {
     "initialBalance": 1000000,
     "balance": 1243450,
-    "equity": 1258450,
-    "freeMargin": 1178450,
+    "equity": 1256050,
+    "freeMargin": 1176050,
     "marginLevel": 9999,
     "currency": "JPY",
     "spreadPips": 0,
@@ -43,19 +43,19 @@
       "lots": 0.5,
       "entryPrice": 159.56,
       "entryTime": 1796085176721,
-      "currentPrice": 159.713,
-      "stopLoss": 159.67,
+      "currentPrice": 159.689,
+      "stopLoss": 159.676,
       "takeProfit": 159.74,
       "hardStopLoss": 159.38,
       "softStopLoss": 159.46,
       "softStopTriggeredTime": null,
       "spikeAvoidanceCount": 0,
-      "pipsPnL": 15.3,
-      "unrealizedPnL": 7650,
+      "pipsPnL": 12.9,
+      "unrealizedPnL": 6450,
       "signalReason": "Bob Volman 20EMA Pullback Breakout (押し目ブレイク) (信頼度: 94%)",
-      "highestPriceSinceEntry": 159.72,
+      "highestPriceSinceEntry": 159.726,
       "lowestPriceSinceEntry": 159.51,
-      "trailingStop": 159.67
+      "trailingStop": 159.676
     },
     {
       "id": "pos_1796085237541_adq",
@@ -64,19 +64,19 @@
       "lots": 0.5,
       "entryPrice": 159.566,
       "entryTime": 1796085237541,
-      "currentPrice": 159.713,
-      "stopLoss": 159.67,
+      "currentPrice": 159.689,
+      "stopLoss": 159.676,
       "takeProfit": 159.746,
       "hardStopLoss": 159.386,
       "softStopLoss": 159.466,
       "softStopTriggeredTime": null,
       "spikeAvoidanceCount": 0,
-      "pipsPnL": 14.7,
-      "unrealizedPnL": 7350,
+      "pipsPnL": 12.3,
+      "unrealizedPnL": 6150,
       "signalReason": "Bob Volman 20EMA Pullback Breakout (押し目ブレイク) (信頼度: 94%)",
-      "highestPriceSinceEntry": 159.72,
+      "highestPriceSinceEntry": 159.726,
       "lowestPriceSinceEntry": 159.51,
-      "trailingStop": 159.67
+      "trailingStop": 159.676
     }
   ],
   "tradeLogs": [
@@ -28586,6 +28586,6 @@
       "tradeId": "trade_1796085131087_ijwf"
     }
   ],
-  "lastUpdated": 1796094172848,
+  "lastUpdated": 1796094914155,
   "startedAt": 1791769904156
 }
