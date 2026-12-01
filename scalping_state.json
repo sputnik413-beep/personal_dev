@@ -27,59 +27,50 @@
   },
   "account": {
     "initialBalance": 1000000,
-    "balance": 1243450,
-    "equity": 1256850,
-    "freeMargin": 1176850,
+    "balance": 1254750,
+    "equity": 1254750,
+    "freeMargin": 1254750,
     "marginLevel": 9999,
     "currency": "JPY",
     "spreadPips": 0,
     "slippagePips": 0
   },
-  "openPositions": [
+  "openPositions": [],
+  "tradeLogs": [
     {
-      "id": "pos_1796085176721_0g2",
-      "pair": "USDJPY",
-      "direction": "BUY",
-      "lots": 0.5,
-      "entryPrice": 159.56,
-      "entryTime": 1796085176721,
-      "currentPrice": 159.697,
-      "stopLoss": 159.676,
-      "takeProfit": 159.74,
-      "hardStopLoss": 159.38,
-      "softStopLoss": 159.46,
-      "softStopTriggeredTime": null,
-      "spikeAvoidanceCount": 0,
-      "pipsPnL": 13.7,
-      "unrealizedPnL": 6850,
-      "signalReason": "Bob Volman 20EMA Pullback Breakout (押し目ブレイク) (信頼度: 94%)",
-      "highestPriceSinceEntry": 159.726,
-      "lowestPriceSinceEntry": 159.51,
-      "trailingStop": 159.676
-    },
-    {
-      "id": "pos_1796085237541_adq",
+      "id": "trade_1796096118396_n420",
       "pair": "USDJPY",
       "direction": "BUY",
       "lots": 0.5,
       "entryPrice": 159.566,
+      "exitPrice": 159.676,
       "entryTime": 1796085237541,
-      "currentPrice": 159.697,
-      "stopLoss": 159.676,
-      "takeProfit": 159.746,
-      "hardStopLoss": 159.386,
-      "softStopLoss": 159.466,
-      "softStopTriggeredTime": null,
-      "spikeAvoidanceCount": 0,
-      "pipsPnL": 13.1,
-      "unrealizedPnL": 6550,
-      "signalReason": "Bob Volman 20EMA Pullback Breakout (押し目ブレイク) (信頼度: 94%)",
-      "highestPriceSinceEntry": 159.726,
-      "lowestPriceSinceEntry": 159.51,
-      "trailingStop": 159.676
-    }
-  ],
-  "tradeLogs": [
+      "exitTime": 1796096118396,
+      "pipsGain": 11,
+      "realizedPnL": 5500,
+      "commissionFee": 399,
+      "netRealizedPnL": 5101,
+      "exitReason": "TRAILING_STOP",
+      "aiAnalysis": "【決済完了: TRAILING_STOP】保有時間 181分。損益: +11 pips (+5,500円 / XM手数料控除後: 5,101円)。",
+      "holdingDurationMinutes": 181
+    },
+    {
+      "id": "trade_1796096118396_229i",
+      "pair": "USDJPY",
+      "direction": "BUY",
+      "lots": 0.5,
+      "entryPrice": 159.56,
+      "exitPrice": 159.676,
+      "entryTime": 1796085176721,
+      "exitTime": 1796096118396,
+      "pipsGain": 11.6,
+      "realizedPnL": 5800,
+      "commissionFee": 399,
+      "netRealizedPnL": 5401,
+      "exitReason": "TRAILING_STOP",
+      "aiAnalysis": "【決済完了: TRAILING_STOP】保有時間 182分。損益: +11.6 pips (+5,800円 / XM手数料控除後: 5,401円)。",
+      "holdingDurationMinutes": 182
+    },
     {
       "id": "trade_1796085131087_ijwf",
       "pair": "USDJPY",
@@ -27964,33 +27955,27 @@
     }
   ],
   "metrics": {
-    "totalTrades": 1662,
-    "wins": 963,
+    "totalTrades": 1664,
+    "wins": 965,
     "losses": 699,
-    "winRate": 57.9,
-    "profitFactor": 1.05,
-    "totalPipsWon": 8307.3,
+    "winRate": 58,
+    "profitFactor": 1.06,
+    "totalPipsWon": 8329.9,
     "totalPipsLost": 8008.5,
-    "netPips": 298.8,
-    "netProfit": 244000,
+    "netPips": 321.4,
+    "netProfit": 255300,
     "maxDrawdown": 252850,
-    "maxDrawdownPercent": 18.45,
+    "maxDrawdownPercent": 18.3,
     "averageWinPips": 8.6,
     "averageLossPips": 11.5,
     "riskRewardRatio": 0.75,
-    "expectancyPips": 0.15,
+    "expectancyPips": 0.16,
     "consecutiveWins": 0,
     "consecutiveLosses": 6,
     "maxConsecutiveWins": 10,
     "maxConsecutiveLosses": 9
   },
   "equityHistory": [
-    {
-      "timestamp": 1795530598785,
-      "equity": 1254750,
-      "balance": 1249650,
-      "tradeId": "trade_1795530598785_mvud"
-    },
     {
       "timestamp": 1795530689388,
       "equity": 1253800,
@@ -28584,8 +28569,14 @@
       "equity": 1243450,
       "balance": 1243450,
       "tradeId": "trade_1796085131087_ijwf"
+    },
+    {
+      "timestamp": 1796096118396,
+      "equity": 1254750,
+      "balance": 1254750,
+      "tradeId": "trade_1796096118396_n420"
     }
   ],
-  "lastUpdated": 1796095654570,
+  "lastUpdated": 1796096118396,
   "startedAt": 1791769904156
 }
