@@ -28,8 +28,8 @@
   "account": {
     "initialBalance": 1000000,
     "balance": 1251150,
-    "equity": 1260100,
-    "freeMargin": 1180100,
+    "equity": 1263100,
+    "freeMargin": 1183100,
     "marginLevel": 9999,
     "currency": "JPY",
     "spreadPips": 0,
@@ -43,19 +43,19 @@
       "lots": 0.5,
       "entryPrice": 160.772,
       "entryTime": 1796150249634,
-      "currentPrice": 160.85,
-      "stopLoss": 160.819,
+      "currentPrice": 160.88,
+      "stopLoss": 160.843,
       "takeProfit": 160.952,
       "hardStopLoss": 160.592,
       "softStopLoss": 160.672,
       "softStopTriggeredTime": null,
       "spikeAvoidanceCount": 0,
-      "pipsPnL": 7.8,
-      "unrealizedPnL": 3900,
+      "pipsPnL": 10.8,
+      "unrealizedPnL": 5400,
       "signalReason": "Bob Volman 20EMA Pullback Breakout (押し目ブレイク) (信頼度: 90%)",
-      "highestPriceSinceEntry": 160.869,
+      "highestPriceSinceEntry": 160.893,
       "lowestPriceSinceEntry": 160.734,
-      "trailingStop": 160.819
+      "trailingStop": 160.843
     },
     {
       "id": "pos_1796150747469_5tz",
@@ -64,19 +64,19 @@
       "lots": 0.5,
       "entryPrice": 160.749,
       "entryTime": 1796150747469,
-      "currentPrice": 160.85,
-      "stopLoss": 160.819,
+      "currentPrice": 160.88,
+      "stopLoss": 160.843,
       "takeProfit": 160.929,
       "hardStopLoss": 160.569,
       "softStopLoss": 160.649,
       "softStopTriggeredTime": null,
       "spikeAvoidanceCount": 0,
-      "pipsPnL": 10.1,
-      "unrealizedPnL": 5050,
+      "pipsPnL": 13.1,
+      "unrealizedPnL": 6550,
       "signalReason": "Bob Volman 20EMA Pullback Breakout (押し目ブレイク) (信頼度: 90%)",
-      "highestPriceSinceEntry": 160.869,
+      "highestPriceSinceEntry": 160.893,
       "lowestPriceSinceEntry": 160.749,
-      "trailingStop": 160.819
+      "trailingStop": 160.843
     }
   ],
   "tradeLogs": [
@@ -28943,6 +28943,6 @@
       "tradeId": "trade_1796150581296_8tur"
     }
   ],
-  "lastUpdated": 1796153930427,
+  "lastUpdated": 1796154670926,
   "startedAt": 1791769904156
 }
