@@ -54,7 +54,7 @@
       "unrealizedPnL": -1250,
       "signalReason": "Volman Block Breakout (ビルドアップ上方ブレイク) (信頼度: 88%)",
       "highestPriceSinceEntry": 159.709,
-      "lowestPriceSinceEntry": 159.674
+      "lowestPriceSinceEntry": 159.663
     },
     {
       "id": "pos_1796096689847_z2b",
@@ -74,7 +74,7 @@
       "unrealizedPnL": 800,
       "signalReason": "Bob Volman 20EMA Pullback Breakout (戻り目ブレイク) (信頼度: 94%)",
       "highestPriceSinceEntry": 159.698,
-      "lowestPriceSinceEntry": 159.674
+      "lowestPriceSinceEntry": 159.663
     }
   ],
   "tradeLogs": [
@@ -28618,6 +28618,6 @@
       "tradeId": "trade_1796096118396_n420"
     }
   ],
-  "lastUpdated": 1796097127075,
+  "lastUpdated": 1796097859993,
   "startedAt": 1791769904156
 }
