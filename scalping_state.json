@@ -28,8 +28,8 @@
   "account": {
     "initialBalance": 1000000,
     "balance": 1255650,
-    "equity": 1256450,
-    "freeMargin": 1176450,
+    "equity": 1266750,
+    "freeMargin": 1186750,
     "marginLevel": 9999,
     "currency": "JPY",
     "spreadPips": 0,
@@ -43,18 +43,19 @@
       "lots": 0.5,
       "entryPrice": 160.454,
       "entryTime": 1796144782517,
-      "currentPrice": 160.467,
-      "stopLoss": 160.354,
+      "currentPrice": 160.57,
+      "stopLoss": 160.546,
       "takeProfit": 160.634,
       "hardStopLoss": 160.274,
       "softStopLoss": 160.354,
       "softStopTriggeredTime": null,
       "spikeAvoidanceCount": 0,
-      "pipsPnL": 1.3,
-      "unrealizedPnL": 650,
+      "pipsPnL": 11.6,
+      "unrealizedPnL": 5800,
       "signalReason": "Bob Volman 20EMA Pullback Breakout (押し目ブレイク) (信頼度: 90%)",
-      "highestPriceSinceEntry": 160.467,
-      "lowestPriceSinceEntry": 160.446
+      "highestPriceSinceEntry": 160.596,
+      "lowestPriceSinceEntry": 160.44,
+      "trailingStop": 160.546
     },
     {
       "id": "pos_1796144963804_c1b",
@@ -63,18 +64,19 @@
       "lots": 0.5,
       "entryPrice": 160.464,
       "entryTime": 1796144963805,
-      "currentPrice": 160.467,
-      "stopLoss": 160.364,
+      "currentPrice": 160.57,
+      "stopLoss": 160.546,
       "takeProfit": 160.644,
       "hardStopLoss": 160.284,
       "softStopLoss": 160.364,
       "softStopTriggeredTime": null,
       "spikeAvoidanceCount": 0,
-      "pipsPnL": 0.3,
-      "unrealizedPnL": 150,
+      "pipsPnL": 10.6,
+      "unrealizedPnL": 5300,
       "signalReason": "Volman Block Breakout (ビルドアップ上方ブレイク) (信頼度: 88%)",
-      "highestPriceSinceEntry": 160.467,
-      "lowestPriceSinceEntry": 160.461
+      "highestPriceSinceEntry": 160.596,
+      "lowestPriceSinceEntry": 160.44,
+      "trailingStop": 160.546
     }
   ],
   "tradeLogs": [
@@ -28839,6 +28841,6 @@
       "tradeId": "trade_1796137554089_6wkh"
     }
   ],
-  "lastUpdated": 1796145009090,
+  "lastUpdated": 1796145752569,
   "startedAt": 1791769904156
 }
