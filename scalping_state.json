@@ -27,38 +27,33 @@
   },
   "account": {
     "initialBalance": 1000000,
-    "balance": 1167950,
-    "equity": 1172300,
-    "freeMargin": 1132300,
+    "balance": 1170950,
+    "equity": 1170950,
+    "freeMargin": 1170950,
     "marginLevel": 9999,
     "currency": "JPY",
     "spreadPips": 0,
     "slippagePips": 0
   },
-  "openPositions": [
+  "openPositions": [],
+  "tradeLogs": [
     {
-      "id": "pos_1796411228889_gfj",
+      "id": "trade_1796420792829_gswu",
       "pair": "USDJPY",
       "direction": "BUY",
       "lots": 0.5,
       "entryPrice": 160.632,
+      "exitPrice": 160.69199999999998,
       "entryTime": 1796411228889,
-      "currentPrice": 160.719,
-      "stopLoss": 160.66899999999998,
-      "takeProfit": 160.812,
-      "hardStopLoss": 160.452,
-      "softStopLoss": 160.532,
-      "softStopTriggeredTime": null,
-      "spikeAvoidanceCount": 0,
-      "pipsPnL": 8.7,
-      "unrealizedPnL": 4350,
-      "signalReason": "Bob Volman 20EMA Pullback Breakout (押し目ブレイク) (信頼度: 90%)",
-      "highestPriceSinceEntry": 160.719,
-      "lowestPriceSinceEntry": 160.554,
-      "trailingStop": 160.66899999999998
-    }
-  ],
-  "tradeLogs": [
+      "exitTime": 1796420792829,
+      "pipsGain": 6,
+      "realizedPnL": 3000,
+      "commissionFee": 402,
+      "netRealizedPnL": 2598,
+      "exitReason": "TRAILING_STOP",
+      "aiAnalysis": "【決済完了: TRAILING_STOP】保有時間 159分。損益: +6 pips (+3,000円 / XM手数料控除後: 2,598円)。",
+      "holdingDurationMinutes": 159
+    },
     {
       "id": "trade_1796420367983_k4oz",
       "pair": "USDJPY",
@@ -30697,33 +30692,27 @@
     }
   ],
   "metrics": {
-    "totalTrades": 1824,
-    "wins": 1051,
+    "totalTrades": 1825,
+    "wins": 1052,
     "losses": 773,
     "winRate": 57.6,
     "profitFactor": 1.03,
-    "totalPipsWon": 9037.7,
+    "totalPipsWon": 9043.7,
     "totalPipsLost": 8889.9,
-    "netPips": 147.8,
-    "netProfit": 168500,
+    "netPips": 153.8,
+    "netProfit": 171500,
     "maxDrawdown": 263200,
-    "maxDrawdownPercent": 20.32,
+    "maxDrawdownPercent": 20.27,
     "averageWinPips": 8.6,
     "averageLossPips": 11.5,
     "riskRewardRatio": 0.75,
-    "expectancyPips": 0.08,
+    "expectancyPips": 0.09,
     "consecutiveWins": 0,
     "consecutiveLosses": 6,
     "maxConsecutiveWins": 10,
     "maxConsecutiveLosses": 9
   },
   "equityHistory": [
-    {
-      "timestamp": 1796218011006,
-      "equity": 1239400,
-      "balance": 1243350,
-      "tradeId": "trade_1796218011006_yhsv"
-    },
     {
       "timestamp": 1796220006796,
       "equity": 1239400,
@@ -31317,8 +31306,14 @@
       "equity": 1172150,
       "balance": 1167950,
       "tradeId": "trade_1796420367983_k4oz"
+    },
+    {
+      "timestamp": 1796420792829,
+      "equity": 1170950,
+      "balance": 1170950,
+      "tradeId": "trade_1796420792829_gswu"
     }
   ],
-  "lastUpdated": 1796420519778,
+  "lastUpdated": 1796420792829,
   "startedAt": 1791769904156
 }
