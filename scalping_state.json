@@ -27,9 +27,9 @@
   },
   "account": {
     "initialBalance": 1000000,
-    "balance": 1145050,
-    "equity": 1146550,
-    "freeMargin": 1066550,
+    "balance": 1139900,
+    "equity": 1147450,
+    "freeMargin": 1067450,
     "marginLevel": 9999,
     "currency": "JPY",
     "spreadPips": 0,
@@ -43,42 +43,59 @@
       "lots": 0.5,
       "entryPrice": 160.256,
       "entryTime": 1796666741032,
-      "currentPrice": 160.373,
-      "stopLoss": 160.339,
+      "currentPrice": 160.388,
+      "stopLoss": 160.357,
       "takeProfit": 160.436,
       "hardStopLoss": 160.076,
       "softStopLoss": 160.156,
       "softStopTriggeredTime": null,
       "spikeAvoidanceCount": 0,
-      "pipsPnL": 11.7,
-      "unrealizedPnL": 5850,
+      "pipsPnL": 13.2,
+      "unrealizedPnL": 6600,
       "signalReason": "Bob Volman 20EMA Pullback Breakout (押し目ブレイク) (信頼度: 90%)",
-      "highestPriceSinceEntry": 160.389,
+      "highestPriceSinceEntry": 160.407,
       "lowestPriceSinceEntry": 160.252,
-      "trailingStop": 160.339
+      "trailingStop": 160.357
     },
     {
-      "id": "pos_1796666876745_haj",
+      "id": "pos_1796670670690_rs7",
+      "pair": "USDJPY",
+      "direction": "SELL",
+      "lots": 0.5,
+      "entryPrice": 160.407,
+      "entryTime": 1796670670690,
+      "currentPrice": 160.388,
+      "stopLoss": 160.507,
+      "takeProfit": 160.227,
+      "hardStopLoss": 160.587,
+      "softStopLoss": 160.507,
+      "softStopTriggeredTime": null,
+      "spikeAvoidanceCount": 0,
+      "pipsPnL": 1.9,
+      "unrealizedPnL": 950,
+      "signalReason": "Bob Volman 20EMA Pullback Breakout (戻り目ブレイク) (信頼度: 90%)",
+      "highestPriceSinceEntry": 160.407,
+      "lowestPriceSinceEntry": 160.37
+    }
+  ],
+  "tradeLogs": [
+    {
+      "id": "trade_1796670594417_ebqy",
       "pair": "USDJPY",
       "direction": "SELL",
       "lots": 0.5,
       "entryPrice": 160.286,
+      "exitPrice": 160.389,
       "entryTime": 1796666876745,
-      "currentPrice": 160.373,
-      "stopLoss": 160.386,
-      "takeProfit": 160.106,
-      "hardStopLoss": 160.466,
-      "softStopLoss": 160.386,
-      "softStopTriggeredTime": null,
-      "spikeAvoidanceCount": 1,
-      "pipsPnL": -8.7,
-      "unrealizedPnL": -4350,
-      "signalReason": "Bob Volman 20EMA Pullback Breakout (戻り目ブレイク) (信頼度: 90%)",
-      "highestPriceSinceEntry": 160.389,
-      "lowestPriceSinceEntry": 160.27
-    }
-  ],
-  "tradeLogs": [
+      "exitTime": 1796670594417,
+      "pipsGain": -10.3,
+      "realizedPnL": -5150,
+      "commissionFee": 401,
+      "netRealizedPnL": -5551,
+      "exitReason": "SOFT_STOP_LOSS",
+      "aiAnalysis": "【決済完了: SOFT_STOP_LOSS [ヒゲ狩り1回吸収耐性]】保有時間 62分。損益: -10.3 pips (-5,150円 / XM手数料控除後: -5,551円)。",
+      "holdingDurationMinutes": 62
+    },
     {
       "id": "trade_1796666861539_w4gd",
       "pair": "USDJPY",
@@ -31176,33 +31193,27 @@
     }
   ],
   "metrics": {
-    "totalTrades": 1851,
+    "totalTrades": 1852,
     "wins": 1066,
-    "losses": 785,
+    "losses": 786,
     "winRate": 57.6,
     "profitFactor": 1.03,
     "totalPipsWon": 9132,
-    "totalPipsLost": 9030,
-    "netPips": 102,
-    "netProfit": 145600,
-    "maxDrawdown": 288100,
-    "maxDrawdownPercent": 22.64,
+    "totalPipsLost": 9040.3,
+    "netPips": 91.7,
+    "netProfit": 140450,
+    "maxDrawdown": 291250,
+    "maxDrawdownPercent": 22.98,
     "averageWinPips": 8.6,
     "averageLossPips": 11.5,
     "riskRewardRatio": 0.75,
-    "expectancyPips": 0.08,
+    "expectancyPips": 0.07,
     "consecutiveWins": 0,
     "consecutiveLosses": 6,
     "maxConsecutiveWins": 10,
     "maxConsecutiveLosses": 9
   },
   "equityHistory": [
-    {
-      "timestamp": 1796283692553,
-      "equity": 1200700,
-      "balance": 1203150,
-      "tradeId": "trade_1796283692553_pp0z"
-    },
     {
       "timestamp": 1796285693339,
       "equity": 1195000,
@@ -31796,8 +31807,14 @@
       "equity": 1146400,
       "balance": 1145050,
       "tradeId": "trade_1796666861539_w4gd"
+    },
+    {
+      "timestamp": 1796670594417,
+      "equity": 1146550,
+      "balance": 1139900,
+      "tradeId": "trade_1796670594417_ebqy"
     }
   ],
-  "lastUpdated": 1796670521583,
+  "lastUpdated": 1796671264536,
   "startedAt": 1791769904156
 }
