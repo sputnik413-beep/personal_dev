@@ -27,7 +27,7 @@
   },
   "account": {
     "initialBalance": 1000000,
-    "balance": 1123100,
+    "balance": 1117550,
     "equity": 1123750,
     "freeMargin": 1043750,
     "marginLevel": 9999,
@@ -43,42 +43,59 @@
       "lots": 0.5,
       "entryPrice": 160.77,
       "entryTime": 1796771243963,
-      "currentPrice": 160.855,
-      "stopLoss": 160.82399999999998,
+      "currentPrice": 160.895,
+      "stopLoss": 160.845,
       "takeProfit": 160.95,
       "hardStopLoss": 160.59,
       "softStopLoss": 160.67,
       "softStopTriggeredTime": null,
       "spikeAvoidanceCount": 0,
-      "pipsPnL": 8.5,
-      "unrealizedPnL": 4250,
+      "pipsPnL": 12.5,
+      "unrealizedPnL": 6250,
       "signalReason": "Bob Volman 20EMA Pullback Breakout (押し目ブレイク) (信頼度: 94%)",
-      "highestPriceSinceEntry": 160.874,
+      "highestPriceSinceEntry": 160.895,
       "lowestPriceSinceEntry": 160.708,
-      "trailingStop": 160.82399999999998
+      "trailingStop": 160.845
     },
     {
-      "id": "pos_1796771289448_uan",
+      "id": "pos_1796776764726_1wg",
+      "pair": "USDJPY",
+      "direction": "SELL",
+      "lots": 0.5,
+      "entryPrice": 160.894,
+      "entryTime": 1796776764726,
+      "currentPrice": 160.895,
+      "stopLoss": 160.994,
+      "takeProfit": 160.714,
+      "hardStopLoss": 161.074,
+      "softStopLoss": 160.994,
+      "softStopTriggeredTime": null,
+      "spikeAvoidanceCount": 0,
+      "pipsPnL": -0.1,
+      "unrealizedPnL": -50,
+      "signalReason": "Volman Block Breakout (ビルドアップ下方ブレイク) (信頼度: 88%)",
+      "highestPriceSinceEntry": 160.895,
+      "lowestPriceSinceEntry": 160.875
+    }
+  ],
+  "tradeLogs": [
+    {
+      "id": "trade_1796776764726_b1g8",
       "pair": "USDJPY",
       "direction": "SELL",
       "lots": 0.5,
       "entryPrice": 160.783,
+      "exitPrice": 160.894,
       "entryTime": 1796771289448,
-      "currentPrice": 160.855,
-      "stopLoss": 160.883,
-      "takeProfit": 160.603,
-      "hardStopLoss": 160.963,
-      "softStopLoss": 160.883,
-      "softStopTriggeredTime": null,
-      "spikeAvoidanceCount": 0,
-      "pipsPnL": -7.2,
-      "unrealizedPnL": -3600,
-      "signalReason": "Bob Volman 20EMA Pullback Breakout (戻り目ブレイク) (信頼度: 90%)",
-      "highestPriceSinceEntry": 160.874,
-      "lowestPriceSinceEntry": 160.708
-    }
-  ],
-  "tradeLogs": [
+      "exitTime": 1796776764726,
+      "pipsGain": -11.1,
+      "realizedPnL": -5550,
+      "commissionFee": 402,
+      "netRealizedPnL": -5952,
+      "exitReason": "SOFT_STOP_LOSS",
+      "aiAnalysis": "【決済完了: SOFT_STOP_LOSS [ヒゲ狩り1回吸収耐性]】保有時間 91分。損益: -11.1 pips (-5,550円 / XM手数料控除後: -5,952円)。",
+      "holdingDurationMinutes": 91
+    },
     {
       "id": "trade_1796769120884_cxq2",
       "pair": "USDJPY",
@@ -31686,17 +31703,17 @@
     }
   ],
   "metrics": {
-    "totalTrades": 1881,
+    "totalTrades": 1882,
     "wins": 1081,
-    "losses": 800,
-    "winRate": 57.5,
+    "losses": 801,
+    "winRate": 57.4,
     "profitFactor": 1.02,
     "totalPipsWon": 9253.2,
-    "totalPipsLost": 9195.1,
-    "netPips": 58.1,
-    "netProfit": 123650,
-    "maxDrawdown": 311350,
-    "maxDrawdownPercent": 24.9,
+    "totalPipsLost": 9206.2,
+    "netPips": 47,
+    "netProfit": 118100,
+    "maxDrawdown": 313600,
+    "maxDrawdownPercent": 25.19,
     "averageWinPips": 8.6,
     "averageLossPips": 11.5,
     "riskRewardRatio": 0.75,
@@ -31707,12 +31724,6 @@
     "maxConsecutiveLosses": 9
   },
   "equityHistory": [
-    {
-      "timestamp": 1796312129600,
-      "equity": 1189950,
-      "balance": 1190500,
-      "tradeId": "trade_1796312129600_cv7f"
-    },
     {
       "timestamp": 1796314580594,
       "equity": 1199500,
@@ -32306,8 +32317,14 @@
       "equity": 1123100,
       "balance": 1123100,
       "tradeId": "trade_1796769120884_cxq2"
+    },
+    {
+      "timestamp": 1796776764726,
+      "equity": 1123750,
+      "balance": 1117550,
+      "tradeId": "trade_1796776764726_b1g8"
     }
   ],
-  "lastUpdated": 1796776344115,
+  "lastUpdated": 1796777081146,
   "startedAt": 1791769904156
 }
