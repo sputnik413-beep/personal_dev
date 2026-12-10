@@ -27,57 +27,50 @@
   },
   "account": {
     "initialBalance": 1000000,
-    "balance": 1214350,
-    "equity": 1213000,
-    "freeMargin": 1133000,
+    "balance": 1218550,
+    "equity": 1218550,
+    "freeMargin": 1218550,
     "marginLevel": 9999,
     "currency": "JPY",
     "spreadPips": 0,
     "slippagePips": 0
   },
-  "openPositions": [
+  "openPositions": [],
+  "tradeLogs": [
     {
-      "id": "pos_1796913770281_xhd",
+      "id": "trade_1796915891230_ovec",
       "pair": "USDJPY",
       "direction": "SELL",
       "lots": 0.5,
       "entryPrice": 161.596,
+      "exitPrice": 161.56,
       "entryTime": 1796913770281,
-      "currentPrice": 161.629,
-      "stopLoss": 161.696,
-      "takeProfit": 161.416,
-      "hardStopLoss": 161.776,
-      "softStopLoss": 161.696,
-      "softStopTriggeredTime": null,
-      "spikeAvoidanceCount": 0,
-      "pipsPnL": -3.3,
-      "unrealizedPnL": -1650,
-      "signalReason": "Bob Volman 20EMA Pullback Breakout (戻り目ブレイク) (信頼度: 94%)",
-      "highestPriceSinceEntry": 161.682,
-      "lowestPriceSinceEntry": 161.528
+      "exitTime": 1796915891230,
+      "pipsGain": 3.6,
+      "realizedPnL": 1800,
+      "commissionFee": 404,
+      "netRealizedPnL": 1396,
+      "exitReason": "TRAILING_STOP",
+      "aiAnalysis": "【決済完了: TRAILING_STOP】保有時間 35分。損益: +3.6 pips (+1,800円 / XM手数料控除後: 1,396円)。",
+      "holdingDurationMinutes": 35
     },
     {
-      "id": "pos_1796914846969_lbv",
+      "id": "trade_1796915602940_8a6c",
       "pair": "USDJPY",
       "direction": "SELL",
       "lots": 0.5,
       "entryPrice": 161.635,
+      "exitPrice": 161.58700000000002,
       "entryTime": 1796914846969,
-      "currentPrice": 161.629,
-      "stopLoss": 161.735,
-      "takeProfit": 161.455,
-      "hardStopLoss": 161.815,
-      "softStopLoss": 161.735,
-      "softStopTriggeredTime": null,
-      "spikeAvoidanceCount": 0,
-      "pipsPnL": 0.6,
-      "unrealizedPnL": 300,
-      "signalReason": "Bob Volman 20EMA Pullback Breakout (戻り目ブレイク) (信頼度: 90%)",
-      "highestPriceSinceEntry": 161.653,
-      "lowestPriceSinceEntry": 161.562
-    }
-  ],
-  "tradeLogs": [
+      "exitTime": 1796915602940,
+      "pipsGain": 4.8,
+      "realizedPnL": 2400,
+      "commissionFee": 404,
+      "netRealizedPnL": 1996,
+      "exitReason": "TRAILING_STOP",
+      "aiAnalysis": "【決済完了: TRAILING_STOP】保有時間 13分。損益: +4.8 pips (+2,400円 / XM手数料控除後: 1,996円)。",
+      "holdingDurationMinutes": 13
+    },
     {
       "id": "trade_1796914816829_igej",
       "pair": "USDJPY",
@@ -32909,39 +32902,27 @@
     }
   ],
   "metrics": {
-    "totalTrades": 1953,
-    "wins": 1127,
+    "totalTrades": 1955,
+    "wins": 1129,
     "losses": 826,
     "winRate": 57.7,
     "profitFactor": 1.04,
-    "totalPipsWon": 9743.6,
+    "totalPipsWon": 9752,
     "totalPipsLost": 9503,
-    "netPips": 240.6,
-    "netProfit": 214900,
+    "netPips": 249,
+    "netProfit": 219100,
     "maxDrawdown": 351700,
-    "maxDrawdownPercent": 26.21,
+    "maxDrawdownPercent": 26.13,
     "averageWinPips": 8.6,
     "averageLossPips": 11.5,
     "riskRewardRatio": 0.75,
-    "expectancyPips": 0.1,
+    "expectancyPips": 0.11,
     "consecutiveWins": 0,
     "consecutiveLosses": 6,
-    "maxConsecutiveWins": 10,
+    "maxConsecutiveWins": 12,
     "maxConsecutiveLosses": 9
   },
   "equityHistory": [
-    {
-      "timestamp": 1796653938091,
-      "equity": 1156900,
-      "balance": 1162000,
-      "tradeId": "trade_1796653938091_c2sy"
-    },
-    {
-      "timestamp": 1796655158252,
-      "equity": 1154550,
-      "balance": 1156550,
-      "tradeId": "trade_1796655158252_6dyv"
-    },
     {
       "timestamp": 1796655279835,
       "equity": 1149100,
@@ -33529,8 +33510,20 @@
       "equity": 1212800,
       "balance": 1214350,
       "tradeId": "trade_1796914816829_igej"
+    },
+    {
+      "timestamp": 1796915602940,
+      "equity": 1217150,
+      "balance": 1216750,
+      "tradeId": "trade_1796915602940_8a6c"
+    },
+    {
+      "timestamp": 1796915891230,
+      "equity": 1218550,
+      "balance": 1218550,
+      "tradeId": "trade_1796915891230_ovec"
     }
   ],
-  "lastUpdated": 1796915163659,
+  "lastUpdated": 1796915891230,
   "startedAt": 1791769904156
 }
