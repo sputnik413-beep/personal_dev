@@ -27,58 +27,50 @@
   },
   "account": {
     "initialBalance": 1000000,
-    "balance": 1225000,
-    "equity": 1225150,
-    "freeMargin": 1145150,
+    "balance": 1228900,
+    "equity": 1228900,
+    "freeMargin": 1228900,
     "marginLevel": 9999,
     "currency": "JPY",
     "spreadPips": 0,
     "slippagePips": 0
   },
-  "openPositions": [
+  "openPositions": [],
+  "tradeLogs": [
     {
-      "id": "pos_1796931710504_sjs",
+      "id": "trade_1796940907302_szkz",
       "pair": "USDJPY",
       "direction": "SELL",
       "lots": 0.5,
       "entryPrice": 161.679,
+      "exitPrice": 161.499,
       "entryTime": 1796931710504,
-      "currentPrice": 161.588,
-      "stopLoss": 161.63400000000001,
-      "takeProfit": 161.499,
-      "hardStopLoss": 161.859,
-      "softStopLoss": 161.779,
-      "softStopTriggeredTime": null,
-      "spikeAvoidanceCount": 0,
-      "pipsPnL": 9.1,
-      "unrealizedPnL": 4550,
-      "signalReason": "Bob Volman 20EMA Pullback Breakout (戻り目ブレイク) (信頼度: 94%)",
-      "highestPriceSinceEntry": 161.738,
-      "lowestPriceSinceEntry": 161.584,
-      "trailingStop": 161.63400000000001
+      "exitTime": 1796940907302,
+      "pipsGain": 18,
+      "realizedPnL": 9000,
+      "commissionFee": 404,
+      "netRealizedPnL": 8596,
+      "exitReason": "TAKE_PROFIT",
+      "aiAnalysis": "【決済完了: TAKE_PROFIT】保有時間 153分。損益: +18 pips (+9,000円 / XM手数料控除後: 8,596円)。",
+      "holdingDurationMinutes": 153
     },
     {
-      "id": "pos_1796934259071_44y",
+      "id": "trade_1796940740553_umhw",
       "pair": "USDJPY",
       "direction": "BUY",
       "lots": 0.5,
       "entryPrice": 161.676,
+      "exitPrice": 161.574,
       "entryTime": 1796934259071,
-      "currentPrice": 161.588,
-      "stopLoss": 161.576,
-      "takeProfit": 161.856,
-      "hardStopLoss": 161.496,
-      "softStopLoss": 161.576,
-      "softStopTriggeredTime": null,
-      "spikeAvoidanceCount": 0,
-      "pipsPnL": -8.8,
-      "unrealizedPnL": -4400,
-      "signalReason": "Bob Volman 20EMA Pullback Breakout (押し目ブレイク) (信頼度: 94%)",
-      "highestPriceSinceEntry": 161.731,
-      "lowestPriceSinceEntry": 161.584
-    }
-  ],
-  "tradeLogs": [
+      "exitTime": 1796940740553,
+      "pipsGain": -10.2,
+      "realizedPnL": -5100,
+      "commissionFee": 404,
+      "netRealizedPnL": -5504,
+      "exitReason": "SOFT_STOP_LOSS",
+      "aiAnalysis": "【決済完了: SOFT_STOP_LOSS】保有時間 108分。損益: -10.2 pips (-5,100円 / XM手数料控除後: -5,504円)。",
+      "holdingDurationMinutes": 108
+    },
     {
       "id": "trade_1796934228890_88em",
       "pair": "USDJPY",
@@ -33097,39 +33089,27 @@
     }
   ],
   "metrics": {
-    "totalTrades": 1964,
-    "wins": 1135,
-    "losses": 829,
+    "totalTrades": 1966,
+    "wins": 1136,
+    "losses": 830,
     "winRate": 57.8,
     "profitFactor": 1.04,
-    "totalPipsWon": 9797.7,
-    "totalPipsLost": 9535.8,
-    "netPips": 261.9,
-    "netProfit": 225550,
+    "totalPipsWon": 9815.7,
+    "totalPipsLost": 9546,
+    "netPips": 269.7,
+    "netProfit": 229450,
     "maxDrawdown": 351700,
-    "maxDrawdownPercent": 26.01,
+    "maxDrawdownPercent": 25.93,
     "averageWinPips": 8.6,
     "averageLossPips": 11.5,
     "riskRewardRatio": 0.75,
-    "expectancyPips": 0.12,
+    "expectancyPips": 0.11,
     "consecutiveWins": 0,
     "consecutiveLosses": 6,
     "maxConsecutiveWins": 12,
     "maxConsecutiveLosses": 9
   },
   "equityHistory": [
-    {
-      "timestamp": 1796681595414,
-      "equity": 1146600,
-      "balance": 1146600,
-      "tradeId": "trade_1796681595414_laqr"
-    },
-    {
-      "timestamp": 1796688086225,
-      "equity": 1134200,
-      "balance": 1140150,
-      "tradeId": "trade_1796688086225_xc63"
-    },
     {
       "timestamp": 1796688116647,
       "equity": 1134100,
@@ -33717,8 +33697,20 @@
       "equity": 1224750,
       "balance": 1225000,
       "tradeId": "trade_1796934228890_88em"
+    },
+    {
+      "timestamp": 1796940740553,
+      "equity": 1225150,
+      "balance": 1219900,
+      "tradeId": "trade_1796940740553_umhw"
+    },
+    {
+      "timestamp": 1796940907302,
+      "equity": 1228900,
+      "balance": 1228900,
+      "tradeId": "trade_1796940907302_szkz"
     }
   ],
-  "lastUpdated": 1796940331585,
+  "lastUpdated": 1796940907302,
   "startedAt": 1791769904156
 }
