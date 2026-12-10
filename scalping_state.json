@@ -28,8 +28,8 @@
   "account": {
     "initialBalance": 1000000,
     "balance": 1174400,
-    "equity": 1168650,
-    "freeMargin": 1088650,
+    "equity": 1186750,
+    "freeMargin": 1106750,
     "marginLevel": 9999,
     "currency": "JPY",
     "spreadPips": 0,
@@ -43,18 +43,19 @@
       "lots": 0.5,
       "entryPrice": 161.245,
       "entryTime": 1796909925613,
-      "currentPrice": 161.19,
-      "stopLoss": 161.145,
+      "currentPrice": 161.371,
+      "stopLoss": 161.321,
       "takeProfit": 161.425,
       "hardStopLoss": 161.065,
       "softStopLoss": 161.145,
       "softStopTriggeredTime": null,
       "spikeAvoidanceCount": 1,
-      "pipsPnL": -5.5,
-      "unrealizedPnL": -2750,
+      "pipsPnL": 12.6,
+      "unrealizedPnL": 6300,
       "signalReason": "Bob Volman 20EMA Pullback Breakout (押し目ブレイク) (信頼度: 90%)",
-      "highestPriceSinceEntry": 161.267,
-      "lowestPriceSinceEntry": 161.145
+      "highestPriceSinceEntry": 161.371,
+      "lowestPriceSinceEntry": 161.145,
+      "trailingStop": 161.321
     },
     {
       "id": "pos_1796910026789_vb5",
@@ -63,18 +64,19 @@
       "lots": 0.5,
       "entryPrice": 161.25,
       "entryTime": 1796910026789,
-      "currentPrice": 161.19,
-      "stopLoss": 161.15,
+      "currentPrice": 161.371,
+      "stopLoss": 161.321,
       "takeProfit": 161.43,
       "hardStopLoss": 161.07,
       "softStopLoss": 161.15,
       "softStopTriggeredTime": null,
       "spikeAvoidanceCount": 2,
-      "pipsPnL": -6,
-      "unrealizedPnL": -3000,
+      "pipsPnL": 12.1,
+      "unrealizedPnL": 6050,
       "signalReason": "Bob Volman 20EMA Pullback Breakout (押し目ブレイク) (信頼度: 90%)",
-      "highestPriceSinceEntry": 161.25,
-      "lowestPriceSinceEntry": 161.145
+      "highestPriceSinceEntry": 161.371,
+      "lowestPriceSinceEntry": 161.145,
+      "trailingStop": 161.321
     }
   ],
   "tradeLogs": [
@@ -33395,6 +33397,6 @@
       "tradeId": "trade_1796909699373_on0q"
     }
   ],
-  "lastUpdated": 1796910725276,
+  "lastUpdated": 1796911462954,
   "startedAt": 1791769904156
 }
