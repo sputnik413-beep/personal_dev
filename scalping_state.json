@@ -43,15 +43,15 @@
       "lots": 0.5,
       "entryPrice": 161.357,
       "entryTime": 1797008848531,
-      "currentPrice": 161.379,
+      "currentPrice": 161.362,
       "stopLoss": 161.257,
       "takeProfit": 161.537,
       "hardStopLoss": 161.177,
       "softStopLoss": 161.257,
       "softStopTriggeredTime": null,
       "spikeAvoidanceCount": 0,
-      "pipsPnL": 2.2,
-      "unrealizedPnL": 1100,
+      "pipsPnL": 0.5,
+      "unrealizedPnL": 250,
       "signalReason": "Volman Block Breakout (ビルドアップ上方ブレイク) (信頼度: 88%)",
       "highestPriceSinceEntry": 161.418,
       "lowestPriceSinceEntry": 161.339
@@ -63,15 +63,15 @@
       "lots": 0.5,
       "entryPrice": 161.358,
       "entryTime": 1797008863643,
-      "currentPrice": 161.379,
+      "currentPrice": 161.362,
       "stopLoss": 161.458,
       "takeProfit": 161.178,
       "hardStopLoss": 161.538,
       "softStopLoss": 161.458,
       "softStopTriggeredTime": null,
       "spikeAvoidanceCount": 0,
-      "pipsPnL": -2.1,
-      "unrealizedPnL": -1050,
+      "pipsPnL": -0.4,
+      "unrealizedPnL": -200,
       "signalReason": "Bob Volman 20EMA Pullback Breakout (戻り目ブレイク) (信頼度: 94%)",
       "highestPriceSinceEntry": 161.418,
       "lowestPriceSinceEntry": 161.339
@@ -34347,6 +34347,6 @@
       "tradeId": "trade_1797007358857_b5wt"
     }
   ],
-  "lastUpdated": 1797016325126,
+  "lastUpdated": 1797017061091,
   "startedAt": 1791769904156
 }
