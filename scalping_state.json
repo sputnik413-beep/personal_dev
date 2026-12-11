@@ -53,7 +53,7 @@
       "pipsPnL": 2,
       "unrealizedPnL": 1000,
       "signalReason": "Bob Volman 20EMA Pullback Breakout (押し目ブレイク) (信頼度: 90%)",
-      "highestPriceSinceEntry": 161.629,
+      "highestPriceSinceEntry": 161.64,
       "lowestPriceSinceEntry": 161.503
     },
     {
@@ -73,7 +73,7 @@
       "pipsPnL": 1.8,
       "unrealizedPnL": 900,
       "signalReason": "Bob Volman 20EMA Pullback Breakout (押し目ブレイク) (信頼度: 90%)",
-      "highestPriceSinceEntry": 161.629,
+      "highestPriceSinceEntry": 161.64,
       "lowestPriceSinceEntry": 161.503
     }
   ],
@@ -33888,6 +33888,6 @@
       "tradeId": "trade_1796951686337_9epk"
     }
   ],
-  "lastUpdated": 1796955896125,
+  "lastUpdated": 1796956634873,
   "startedAt": 1791769904156
 }
