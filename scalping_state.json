@@ -27,9 +27,9 @@
   },
   "account": {
     "initialBalance": 1000000,
-    "balance": 1250300,
-    "equity": 1250700,
-    "freeMargin": 1170700,
+    "balance": 1245050,
+    "equity": 1250300,
+    "freeMargin": 1210300,
     "marginLevel": 9999,
     "currency": "JPY",
     "spreadPips": 0,
@@ -43,41 +43,59 @@
       "lots": 0.5,
       "entryPrice": 161.792,
       "entryTime": 1797257636787,
-      "currentPrice": 161.809,
-      "stopLoss": 161.692,
+      "currentPrice": 161.897,
+      "stopLoss": 161.863,
       "takeProfit": 161.972,
       "hardStopLoss": 161.612,
       "softStopLoss": 161.692,
       "softStopTriggeredTime": null,
       "spikeAvoidanceCount": 0,
-      "pipsPnL": 1.7,
-      "unrealizedPnL": 850,
+      "pipsPnL": 10.5,
+      "unrealizedPnL": 5250,
       "signalReason": "Volman Block Breakout (ビルドアップ上方ブレイク) (信頼度: 88%)",
-      "highestPriceSinceEntry": 161.818,
-      "lowestPriceSinceEntry": 161.752
+      "highestPriceSinceEntry": 161.913,
+      "lowestPriceSinceEntry": 161.752,
+      "trailingStop": 161.863
     },
     {
-      "id": "pos_1797258762695_qga",
+      "id": "pos_1797259984714_yry",
+      "pair": "USDJPY",
+      "direction": "BUY",
+      "lots": 0.5,
+      "entryPrice": 161.897,
+      "entryTime": 1797259984714,
+      "currentPrice": 161.897,
+      "stopLoss": 161.797,
+      "takeProfit": 162.077,
+      "hardStopLoss": 161.717,
+      "softStopLoss": 161.797,
+      "softStopTriggeredTime": null,
+      "spikeAvoidanceCount": 0,
+      "pipsPnL": 0,
+      "unrealizedPnL": 0,
+      "signalReason": "Volman Block Breakout (ビルドアップ上方ブレイク) (信頼度: 88%)",
+      "highestPriceSinceEntry": 161.897,
+      "lowestPriceSinceEntry": 161.897
+    }
+  ],
+  "tradeLogs": [
+    {
+      "id": "trade_1797259954268_4ngd",
       "pair": "USDJPY",
       "direction": "SELL",
       "lots": 0.5,
       "entryPrice": 161.8,
+      "exitPrice": 161.905,
       "entryTime": 1797258762695,
-      "currentPrice": 161.809,
-      "stopLoss": 161.9,
-      "takeProfit": 161.62,
-      "hardStopLoss": 161.98,
-      "softStopLoss": 161.9,
-      "softStopTriggeredTime": null,
-      "spikeAvoidanceCount": 0,
-      "pipsPnL": -0.9,
-      "unrealizedPnL": -450,
-      "signalReason": "Bob Volman 20EMA Pullback Breakout (戻り目ブレイク) (信頼度: 94%)",
-      "highestPriceSinceEntry": 161.818,
-      "lowestPriceSinceEntry": 161.788
-    }
-  ],
-  "tradeLogs": [
+      "exitTime": 1797259954268,
+      "pipsGain": -10.5,
+      "realizedPnL": -5250,
+      "commissionFee": 405,
+      "netRealizedPnL": -5655,
+      "exitReason": "SOFT_STOP_LOSS",
+      "aiAnalysis": "【決済完了: SOFT_STOP_LOSS】保有時間 20分。損益: -10.5 pips (-5,250円 / XM手数料控除後: -5,655円)。",
+      "holdingDurationMinutes": 20
+    },
     {
       "id": "trade_1797258732591_oefv",
       "pair": "USDJPY",
@@ -34065,33 +34083,27 @@
     }
   ],
   "metrics": {
-    "totalTrades": 2021,
+    "totalTrades": 2022,
     "wins": 1173,
-    "losses": 848,
+    "losses": 849,
     "winRate": 58,
     "profitFactor": 1.05,
     "totalPipsWon": 10065.2,
-    "totalPipsLost": 9752.7,
-    "netPips": 312.5,
-    "netProfit": 250850,
+    "totalPipsLost": 9763.2,
+    "netPips": 302,
+    "netProfit": 245600,
     "maxDrawdown": 351700,
-    "maxDrawdownPercent": 25.53,
+    "maxDrawdownPercent": 25.63,
     "averageWinPips": 8.6,
     "averageLossPips": 11.5,
     "riskRewardRatio": 0.75,
-    "expectancyPips": 0.17,
+    "expectancyPips": 0.16,
     "consecutiveWins": 0,
     "consecutiveLosses": 6,
     "maxConsecutiveWins": 12,
     "maxConsecutiveLosses": 9
   },
   "equityHistory": [
-    {
-      "timestamp": 1796845286388,
-      "equity": 1106400,
-      "balance": 1106400,
-      "tradeId": "trade_1796845286388_6oks"
-    },
     {
       "timestamp": 1796845453186,
       "equity": 1114200,
@@ -34685,8 +34697,14 @@
       "equity": 1250850,
       "balance": 1250300,
       "tradeId": "trade_1797258732591_oefv"
+    },
+    {
+      "timestamp": 1797259954268,
+      "equity": 1250700,
+      "balance": 1245050,
+      "tradeId": "trade_1797259954268_4ngd"
     }
   ],
-  "lastUpdated": 1797259245595,
+  "lastUpdated": 1797259984714,
   "startedAt": 1791769904156
 }
