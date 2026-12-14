@@ -28,8 +28,8 @@
   "account": {
     "initialBalance": 1000000,
     "balance": 1243800,
-    "equity": 1251500,
-    "freeMargin": 1171500,
+    "equity": 1253500,
+    "freeMargin": 1173500,
     "marginLevel": 9999,
     "currency": "JPY",
     "spreadPips": 0,
@@ -43,19 +43,19 @@
       "lots": 0.5,
       "entryPrice": 161.706,
       "entryTime": 1797269379133,
-      "currentPrice": 161.798,
-      "stopLoss": 161.749,
+      "currentPrice": 161.818,
+      "stopLoss": 161.783,
       "takeProfit": 161.886,
       "hardStopLoss": 161.526,
       "softStopLoss": 161.606,
       "softStopTriggeredTime": null,
       "spikeAvoidanceCount": 0,
-      "pipsPnL": 9.2,
-      "unrealizedPnL": 4600,
+      "pipsPnL": 11.2,
+      "unrealizedPnL": 5600,
       "signalReason": "Bob Volman 20EMA Pullback Breakout (押し目ブレイク) (信頼度: 94%)",
-      "highestPriceSinceEntry": 161.799,
+      "highestPriceSinceEntry": 161.833,
       "lowestPriceSinceEntry": 161.705,
-      "trailingStop": 161.749
+      "trailingStop": 161.783
     },
     {
       "id": "pos_1797269606524_hqu",
@@ -64,18 +64,19 @@
       "lots": 0.5,
       "entryPrice": 161.736,
       "entryTime": 1797269606524,
-      "currentPrice": 161.798,
-      "stopLoss": 161.636,
+      "currentPrice": 161.818,
+      "stopLoss": 161.783,
       "takeProfit": 161.916,
       "hardStopLoss": 161.556,
       "softStopLoss": 161.636,
       "softStopTriggeredTime": null,
       "spikeAvoidanceCount": 0,
-      "pipsPnL": 6.2,
-      "unrealizedPnL": 3100,
+      "pipsPnL": 8.2,
+      "unrealizedPnL": 4100,
       "signalReason": "Bob Volman 20EMA Pullback Breakout (押し目ブレイク) (信頼度: 90%)",
-      "highestPriceSinceEntry": 161.799,
-      "lowestPriceSinceEntry": 161.708
+      "highestPriceSinceEntry": 161.833,
+      "lowestPriceSinceEntry": 161.708,
+      "trailingStop": 161.783
     }
   ],
   "tradeLogs": [
@@ -34807,6 +34808,6 @@
       "tradeId": "trade_1797269560167_o63i"
     }
   ],
-  "lastUpdated": 1797273275427,
+  "lastUpdated": 1797274011139,
   "startedAt": 1791769904156
 }
