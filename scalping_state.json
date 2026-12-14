@@ -43,15 +43,15 @@
       "lots": 0.5,
       "entryPrice": 161.787,
       "entryTime": 1797274836244,
-      "currentPrice": 161.827,
+      "currentPrice": 161.828,
       "stopLoss": 161.887,
       "takeProfit": 161.607,
       "hardStopLoss": 161.967,
       "softStopLoss": 161.887,
       "softStopTriggeredTime": null,
       "spikeAvoidanceCount": 0,
-      "pipsPnL": -4,
-      "unrealizedPnL": -2000,
+      "pipsPnL": -4.1,
+      "unrealizedPnL": -2050,
       "signalReason": "Volman Block Breakout (ビルドアップ下方ブレイク) (信頼度: 88%)",
       "highestPriceSinceEntry": 161.884,
       "lowestPriceSinceEntry": 161.759
@@ -63,15 +63,15 @@
       "lots": 0.5,
       "entryPrice": 161.817,
       "entryTime": 1797278390162,
-      "currentPrice": 161.827,
+      "currentPrice": 161.828,
       "stopLoss": 161.717,
       "takeProfit": 161.997,
       "hardStopLoss": 161.637,
       "softStopLoss": 161.717,
       "softStopTriggeredTime": null,
       "spikeAvoidanceCount": 0,
-      "pipsPnL": 1,
-      "unrealizedPnL": 500,
+      "pipsPnL": 1.1,
+      "unrealizedPnL": 550,
       "signalReason": "Volman Block Breakout (ビルドアップ上方ブレイク) (信頼度: 88%)",
       "highestPriceSinceEntry": 161.835,
       "lowestPriceSinceEntry": 161.794
@@ -34857,6 +34857,6 @@
       "tradeId": "trade_1797278269304_ciol"
     }
   ],
-  "lastUpdated": 1797280670199,
+  "lastUpdated": 1797281411936,
   "startedAt": 1791769904156
 }
