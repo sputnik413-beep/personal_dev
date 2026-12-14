@@ -43,18 +43,19 @@
       "lots": 0.5,
       "entryPrice": 161.778,
       "entryTime": 1797274721615,
-      "currentPrice": 161.816,
-      "stopLoss": 161.678,
+      "currentPrice": 161.857,
+      "stopLoss": 161.809,
       "takeProfit": 161.958,
       "hardStopLoss": 161.598,
       "softStopLoss": 161.678,
       "softStopTriggeredTime": null,
       "spikeAvoidanceCount": 0,
-      "pipsPnL": 3.8,
-      "unrealizedPnL": 1900,
+      "pipsPnL": 7.9,
+      "unrealizedPnL": 3950,
       "signalReason": "BB Trend Expansion (トレンド同調バンドブレイク) (信頼度: 84%)",
-      "highestPriceSinceEntry": 161.819,
-      "lowestPriceSinceEntry": 161.759
+      "highestPriceSinceEntry": 161.859,
+      "lowestPriceSinceEntry": 161.759,
+      "trailingStop": 161.809
     },
     {
       "id": "pos_1797274836244_h8j",
@@ -63,17 +64,17 @@
       "lots": 0.5,
       "entryPrice": 161.787,
       "entryTime": 1797274836244,
-      "currentPrice": 161.816,
+      "currentPrice": 161.857,
       "stopLoss": 161.887,
       "takeProfit": 161.607,
       "hardStopLoss": 161.967,
       "softStopLoss": 161.887,
       "softStopTriggeredTime": null,
       "spikeAvoidanceCount": 0,
-      "pipsPnL": -2.9,
-      "unrealizedPnL": -1450,
+      "pipsPnL": -7,
+      "unrealizedPnL": -3500,
       "signalReason": "Volman Block Breakout (ビルドアップ下方ブレイク) (信頼度: 88%)",
-      "highestPriceSinceEntry": 161.819,
+      "highestPriceSinceEntry": 161.859,
       "lowestPriceSinceEntry": 161.759
     }
   ],
@@ -34840,6 +34841,6 @@
       "tradeId": "trade_1797274676134_axo8"
     }
   ],
-  "lastUpdated": 1797276226143,
+  "lastUpdated": 1797276967385,
   "startedAt": 1791769904156
 }
