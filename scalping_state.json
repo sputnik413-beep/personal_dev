@@ -27,9 +27,9 @@
   },
   "account": {
     "initialBalance": 1000000,
-    "balance": 1243800,
-    "equity": 1253500,
-    "freeMargin": 1173500,
+    "balance": 1250000,
+    "equity": 1249900,
+    "freeMargin": 1209900,
     "marginLevel": 9999,
     "currency": "JPY",
     "spreadPips": 0,
@@ -37,49 +37,61 @@
   },
   "openPositions": [
     {
-      "id": "pos_1797269379133_5vh",
+      "id": "pos_1797274721615_ave",
       "pair": "USDJPY",
       "direction": "BUY",
       "lots": 0.5,
-      "entryPrice": 161.706,
-      "entryTime": 1797269379133,
-      "currentPrice": 161.818,
-      "stopLoss": 161.783,
-      "takeProfit": 161.886,
-      "hardStopLoss": 161.526,
-      "softStopLoss": 161.606,
+      "entryPrice": 161.778,
+      "entryTime": 1797274721615,
+      "currentPrice": 161.776,
+      "stopLoss": 161.678,
+      "takeProfit": 161.958,
+      "hardStopLoss": 161.598,
+      "softStopLoss": 161.678,
       "softStopTriggeredTime": null,
       "spikeAvoidanceCount": 0,
-      "pipsPnL": 11.2,
-      "unrealizedPnL": 5600,
-      "signalReason": "Bob Volman 20EMA Pullback Breakout (押し目ブレイク) (信頼度: 94%)",
-      "highestPriceSinceEntry": 161.833,
-      "lowestPriceSinceEntry": 161.705,
-      "trailingStop": 161.783
-    },
+      "pipsPnL": -0.2,
+      "unrealizedPnL": -100,
+      "signalReason": "BB Trend Expansion (トレンド同調バンドブレイク) (信頼度: 84%)",
+      "highestPriceSinceEntry": 161.779,
+      "lowestPriceSinceEntry": 161.776
+    }
+  ],
+  "tradeLogs": [
     {
-      "id": "pos_1797269606524_hqu",
+      "id": "trade_1797274676134_axo8",
       "pair": "USDJPY",
       "direction": "BUY",
       "lots": 0.5,
       "entryPrice": 161.736,
+      "exitPrice": 161.783,
       "entryTime": 1797269606524,
-      "currentPrice": 161.818,
-      "stopLoss": 161.783,
-      "takeProfit": 161.916,
-      "hardStopLoss": 161.556,
-      "softStopLoss": 161.636,
-      "softStopTriggeredTime": null,
-      "spikeAvoidanceCount": 0,
-      "pipsPnL": 8.2,
-      "unrealizedPnL": 4100,
-      "signalReason": "Bob Volman 20EMA Pullback Breakout (押し目ブレイク) (信頼度: 90%)",
-      "highestPriceSinceEntry": 161.833,
-      "lowestPriceSinceEntry": 161.708,
-      "trailingStop": 161.783
-    }
-  ],
-  "tradeLogs": [
+      "exitTime": 1797274676134,
+      "pipsGain": 4.7,
+      "realizedPnL": 2350,
+      "commissionFee": 404,
+      "netRealizedPnL": 1946,
+      "exitReason": "TRAILING_STOP",
+      "aiAnalysis": "【決済完了: TRAILING_STOP】保有時間 84分。損益: +4.7 pips (+2,350円 / XM手数料控除後: 1,946円)。",
+      "holdingDurationMinutes": 84
+    },
+    {
+      "id": "trade_1797274676134_cxsn",
+      "pair": "USDJPY",
+      "direction": "BUY",
+      "lots": 0.5,
+      "entryPrice": 161.706,
+      "exitPrice": 161.783,
+      "entryTime": 1797269379133,
+      "exitTime": 1797274676134,
+      "pipsGain": 7.7,
+      "realizedPnL": 3850,
+      "commissionFee": 404,
+      "netRealizedPnL": 3446,
+      "exitReason": "TRAILING_STOP",
+      "aiAnalysis": "【決済完了: TRAILING_STOP】保有時間 88分。損益: +7.7 pips (+3,850円 / XM手数料控除後: 3,446円)。",
+      "holdingDurationMinutes": 88
+    },
     {
       "id": "trade_1797269560167_o63i",
       "pair": "USDJPY",
@@ -34186,17 +34198,17 @@
     }
   ],
   "metrics": {
-    "totalTrades": 2028,
-    "wins": 1177,
+    "totalTrades": 2030,
+    "wins": 1179,
     "losses": 851,
-    "winRate": 58,
+    "winRate": 58.1,
     "profitFactor": 1.05,
-    "totalPipsWon": 10085.6,
+    "totalPipsWon": 10098,
     "totalPipsLost": 9786.1,
-    "netPips": 299.5,
-    "netProfit": 244350,
+    "netPips": 311.9,
+    "netProfit": 250550,
     "maxDrawdown": 351700,
-    "maxDrawdownPercent": 25.65,
+    "maxDrawdownPercent": 25.54,
     "averageWinPips": 8.6,
     "averageLossPips": 11.5,
     "riskRewardRatio": 0.75,
@@ -34207,12 +34219,6 @@
     "maxConsecutiveLosses": 9
   },
   "equityHistory": [
-    {
-      "timestamp": 1796846808839,
-      "equity": 1129250,
-      "balance": 1132850,
-      "tradeId": "trade_1796846808839_hyoq"
-    },
     {
       "timestamp": 1796846944865,
       "equity": 1127950,
@@ -34806,8 +34812,14 @@
       "equity": 1245900,
       "balance": 1243800,
       "tradeId": "trade_1797269560167_o63i"
+    },
+    {
+      "timestamp": 1797274676134,
+      "equity": 1250000,
+      "balance": 1250000,
+      "tradeId": "trade_1797274676134_axo8"
     }
   ],
-  "lastUpdated": 1797274011139,
+  "lastUpdated": 1797274752001,
   "startedAt": 1791769904156
 }
