@@ -28,8 +28,8 @@
   "account": {
     "initialBalance": 1000000,
     "balance": 1247400,
-    "equity": 1251000,
-    "freeMargin": 1211000,
+    "equity": 1250750,
+    "freeMargin": 1210750,
     "marginLevel": 9999,
     "currency": "JPY",
     "spreadPips": 0,
@@ -43,15 +43,15 @@
       "lots": 0.5,
       "entryPrice": 161.787,
       "entryTime": 1797274836244,
-      "currentPrice": 161.715,
+      "currentPrice": 161.72,
       "stopLoss": 161.887,
       "takeProfit": 161.607,
       "hardStopLoss": 161.967,
       "softStopLoss": 161.887,
       "softStopTriggeredTime": null,
       "spikeAvoidanceCount": 0,
-      "pipsPnL": 7.2,
-      "unrealizedPnL": 3600,
+      "pipsPnL": 6.7,
+      "unrealizedPnL": 3350,
       "signalReason": "Volman Block Breakout (ビルドアップ下方ブレイク) (信頼度: 88%)",
       "highestPriceSinceEntry": 161.884,
       "lowestPriceSinceEntry": 161.708
@@ -34854,6 +34854,6 @@
       "tradeId": "trade_1797285971530_oiuw"
     }
   ],
-  "lastUpdated": 1797287336838,
+  "lastUpdated": 1797288073801,
   "startedAt": 1791769904156
 }
