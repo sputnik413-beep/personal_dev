@@ -28,8 +28,8 @@
   "account": {
     "initialBalance": 1000000,
     "balance": 1296750,
-    "equity": 1292550,
-    "freeMargin": 1212550,
+    "equity": 1300650,
+    "freeMargin": 1220650,
     "marginLevel": 9999,
     "currency": "JPY",
     "spreadPips": 0,
@@ -43,18 +43,19 @@
       "lots": 0.5,
       "entryPrice": 161.728,
       "entryTime": 1797356623485,
-      "currentPrice": 161.709,
-      "stopLoss": 161.628,
+      "currentPrice": 161.79,
+      "stopLoss": 161.78199999999998,
       "takeProfit": 161.908,
       "hardStopLoss": 161.548,
       "softStopLoss": 161.628,
       "softStopTriggeredTime": null,
       "spikeAvoidanceCount": 0,
-      "pipsPnL": -1.9,
-      "unrealizedPnL": -950,
+      "pipsPnL": 6.2,
+      "unrealizedPnL": 3100,
       "signalReason": "Bob Volman 20EMA Pullback Breakout (押し目ブレイク) (信頼度: 94%)",
-      "highestPriceSinceEntry": 161.783,
-      "lowestPriceSinceEntry": 161.681
+      "highestPriceSinceEntry": 161.832,
+      "lowestPriceSinceEntry": 161.668,
+      "trailingStop": 161.78199999999998
     },
     {
       "id": "pos_1797357044804_2qj",
@@ -63,18 +64,18 @@
       "lots": 0.5,
       "entryPrice": 161.774,
       "entryTime": 1797357044804,
-      "currentPrice": 161.709,
+      "currentPrice": 161.79,
       "stopLoss": 161.674,
       "takeProfit": 161.954,
       "hardStopLoss": 161.594,
       "softStopLoss": 161.674,
       "softStopTriggeredTime": null,
-      "spikeAvoidanceCount": 0,
-      "pipsPnL": -6.5,
-      "unrealizedPnL": -3250,
+      "spikeAvoidanceCount": 1,
+      "pipsPnL": 1.6,
+      "unrealizedPnL": 800,
       "signalReason": "Bob Volman 20EMA Pullback Breakout (押し目ブレイク) (信頼度: 94%)",
-      "highestPriceSinceEntry": 161.779,
-      "lowestPriceSinceEntry": 161.681
+      "highestPriceSinceEntry": 161.832,
+      "lowestPriceSinceEntry": 161.668
     }
   ],
   "tradeLogs": [
@@ -35265,6 +35266,6 @@
       "tradeId": "trade_1797356862834_xzrb"
     }
   ],
-  "lastUpdated": 1797357530366,
+  "lastUpdated": 1797358268709,
   "startedAt": 1791769904156
 }
