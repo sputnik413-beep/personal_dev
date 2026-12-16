@@ -28,8 +28,8 @@
   "account": {
     "initialBalance": 1000000,
     "balance": 1268950,
-    "equity": 1268650,
-    "freeMargin": 1188650,
+    "equity": 1279550,
+    "freeMargin": 1199550,
     "marginLevel": 9999,
     "currency": "JPY",
     "spreadPips": 0,
@@ -43,18 +43,19 @@
       "lots": 0.5,
       "entryPrice": 161.968,
       "entryTime": 1797431120655,
-      "currentPrice": 161.964,
-      "stopLoss": 162.068,
+      "currentPrice": 161.855,
+      "stopLoss": 161.875,
       "takeProfit": 161.788,
       "hardStopLoss": 162.148,
       "softStopLoss": 162.068,
       "softStopTriggeredTime": null,
       "spikeAvoidanceCount": 0,
-      "pipsPnL": 0.4,
-      "unrealizedPnL": 200,
+      "pipsPnL": 11.3,
+      "unrealizedPnL": 5650,
       "signalReason": "Bob Volman 20EMA Pullback Breakout (戻り目ブレイク) (信頼度: 94%)",
-      "highestPriceSinceEntry": 161.969,
-      "lowestPriceSinceEntry": 161.9
+      "highestPriceSinceEntry": 161.973,
+      "lowestPriceSinceEntry": 161.825,
+      "trailingStop": 161.875
     },
     {
       "id": "pos_1797431606556_mef",
@@ -63,18 +64,19 @@
       "lots": 0.5,
       "entryPrice": 161.954,
       "entryTime": 1797431606557,
-      "currentPrice": 161.964,
-      "stopLoss": 162.054,
+      "currentPrice": 161.855,
+      "stopLoss": 161.875,
       "takeProfit": 161.774,
       "hardStopLoss": 162.134,
       "softStopLoss": 162.054,
       "softStopTriggeredTime": null,
       "spikeAvoidanceCount": 0,
-      "pipsPnL": -1,
-      "unrealizedPnL": -500,
+      "pipsPnL": 9.9,
+      "unrealizedPnL": 4950,
       "signalReason": "Bob Volman 20EMA Pullback Breakout (戻り目ブレイク) (信頼度: 90%)",
-      "highestPriceSinceEntry": 161.969,
-      "lowestPriceSinceEntry": 161.944
+      "highestPriceSinceEntry": 161.973,
+      "lowestPriceSinceEntry": 161.825,
+      "trailingStop": 161.875
     }
   ],
   "tradeLogs": [
@@ -35605,6 +35607,6 @@
       "tradeId": "trade_1797431576289_0g9e"
     }
   ],
-  "lastUpdated": 1797431954118,
+  "lastUpdated": 1797432708876,
   "startedAt": 1791769904156
 }
