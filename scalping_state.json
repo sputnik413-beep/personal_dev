@@ -27,59 +27,50 @@
   },
   "account": {
     "initialBalance": 1000000,
-    "balance": 1356250,
-    "equity": 1361600,
-    "freeMargin": 1281600,
+    "balance": 1360300,
+    "equity": 1360300,
+    "freeMargin": 1360300,
     "marginLevel": 9999,
     "currency": "JPY",
     "spreadPips": 0,
     "slippagePips": 0
   },
-  "openPositions": [
+  "openPositions": [],
+  "tradeLogs": [
     {
-      "id": "pos_1797584610786_uaj",
-      "pair": "USDJPY",
-      "direction": "SELL",
-      "lots": 0.5,
-      "entryPrice": 161.431,
-      "entryTime": 1797584610786,
-      "currentPrice": 161.367,
-      "stopLoss": 161.38000000000002,
-      "takeProfit": 161.251,
-      "hardStopLoss": 161.611,
-      "softStopLoss": 161.531,
-      "softStopTriggeredTime": null,
-      "spikeAvoidanceCount": 0,
-      "pipsPnL": 6.4,
-      "unrealizedPnL": 3200,
-      "signalReason": "Volman Block Breakout (ビルドアップ下方ブレイク) (信頼度: 88%)",
-      "highestPriceSinceEntry": 161.431,
-      "lowestPriceSinceEntry": 161.33,
-      "trailingStop": 161.38000000000002
-    },
-    {
-      "id": "pos_1797584640911_yst",
+      "id": "trade_1797585258784_480i",
       "pair": "USDJPY",
       "direction": "SELL",
       "lots": 0.5,
       "entryPrice": 161.41,
+      "exitPrice": 161.38000000000002,
       "entryTime": 1797584640911,
-      "currentPrice": 161.367,
-      "stopLoss": 161.38000000000002,
-      "takeProfit": 161.23,
-      "hardStopLoss": 161.59,
-      "softStopLoss": 161.51,
-      "softStopTriggeredTime": null,
-      "spikeAvoidanceCount": 0,
-      "pipsPnL": 4.3,
-      "unrealizedPnL": 2150,
-      "signalReason": "Bob Volman 20EMA Pullback Breakout (戻り目ブレイク) (信頼度: 94%)",
-      "highestPriceSinceEntry": 161.419,
-      "lowestPriceSinceEntry": 161.33,
-      "trailingStop": 161.38000000000002
-    }
-  ],
-  "tradeLogs": [
+      "exitTime": 1797585258784,
+      "pipsGain": 3,
+      "realizedPnL": 1500,
+      "commissionFee": 403,
+      "netRealizedPnL": 1097,
+      "exitReason": "TRAILING_STOP",
+      "aiAnalysis": "【決済完了: TRAILING_STOP】保有時間 10分。損益: +3 pips (+1,500円 / XM手数料控除後: 1,097円)。",
+      "holdingDurationMinutes": 10
+    },
+    {
+      "id": "trade_1797585258784_fdlf",
+      "pair": "USDJPY",
+      "direction": "SELL",
+      "lots": 0.5,
+      "entryPrice": 161.431,
+      "exitPrice": 161.38000000000002,
+      "entryTime": 1797584610786,
+      "exitTime": 1797585258784,
+      "pipsGain": 5.1,
+      "realizedPnL": 2550,
+      "commissionFee": 403,
+      "netRealizedPnL": 2147,
+      "exitReason": "TRAILING_STOP",
+      "aiAnalysis": "【決済完了: TRAILING_STOP】保有時間 11分。損益: +5.1 pips (+2,550円 / XM手数料控除後: 2,147円)。",
+      "holdingDurationMinutes": 11
+    },
     {
       "id": "trade_1797584505065_gi6x",
       "pair": "USDJPY",
@@ -36481,33 +36472,27 @@
     }
   ],
   "metrics": {
-    "totalTrades": 2163,
-    "wins": 1266,
+    "totalTrades": 2165,
+    "wins": 1268,
     "losses": 897,
-    "winRate": 58.5,
+    "winRate": 58.6,
     "profitFactor": 1.06,
-    "totalPipsWon": 10840.8,
+    "totalPipsWon": 10848.9,
     "totalPipsLost": 10316.4,
-    "netPips": 524.4,
-    "netProfit": 356800,
+    "netPips": 532.5,
+    "netProfit": 360850,
     "maxDrawdown": 351700,
-    "maxDrawdownPercent": 23.71,
+    "maxDrawdownPercent": 23.64,
     "averageWinPips": 8.6,
     "averageLossPips": 11.5,
     "riskRewardRatio": 0.75,
-    "expectancyPips": 0.26,
+    "expectancyPips": 0.27,
     "consecutiveWins": 0,
     "consecutiveLosses": 6,
     "maxConsecutiveWins": 12,
     "maxConsecutiveLosses": 9
   },
   "equityHistory": [
-    {
-      "timestamp": 1797355527114,
-      "equity": 1298600,
-      "balance": 1298600,
-      "tradeId": "trade_1797355527114_2zuz"
-    },
     {
       "timestamp": 1797356427174,
       "equity": 1298850,
@@ -37101,8 +37086,14 @@
       "equity": 1356250,
       "balance": 1356250,
       "tradeId": "trade_1797584505065_gi6x"
+    },
+    {
+      "timestamp": 1797585258784,
+      "equity": 1360300,
+      "balance": 1360300,
+      "tradeId": "trade_1797585258784_480i"
     }
   ],
-  "lastUpdated": 1797585138690,
+  "lastUpdated": 1797585258784,
   "startedAt": 1791769904156
 }
