@@ -27,59 +27,50 @@
   },
   "account": {
     "initialBalance": 1000000,
-    "balance": 1328900,
-    "equity": 1340000,
-    "freeMargin": 1260000,
+    "balance": 1335600,
+    "equity": 1335600,
+    "freeMargin": 1335600,
     "marginLevel": 9999,
     "currency": "JPY",
     "spreadPips": 0,
     "slippagePips": 0
   },
-  "openPositions": [
+  "openPositions": [],
+  "tradeLogs": [
     {
-      "id": "pos_1797625727518_svu",
-      "pair": "USDJPY",
-      "direction": "BUY",
-      "lots": 0.5,
-      "entryPrice": 161.713,
-      "entryTime": 1797625727519,
-      "currentPrice": 161.855,
-      "stopLoss": 161.81099999999998,
-      "takeProfit": 161.893,
-      "hardStopLoss": 161.533,
-      "softStopLoss": 161.613,
-      "softStopTriggeredTime": null,
-      "spikeAvoidanceCount": 0,
-      "pipsPnL": 14.2,
-      "unrealizedPnL": 7100,
-      "signalReason": "Bob Volman 20EMA Pullback Breakout (押し目ブレイク) (信頼度: 94%)",
-      "highestPriceSinceEntry": 161.861,
-      "lowestPriceSinceEntry": 161.696,
-      "trailingStop": 161.81099999999998
-    },
-    {
-      "id": "pos_1797627279967_abu",
+      "id": "trade_1797627884852_2jpo",
       "pair": "USDJPY",
       "direction": "BUY",
       "lots": 0.5,
       "entryPrice": 161.775,
+      "exitPrice": 161.81099999999998,
       "entryTime": 1797627279967,
-      "currentPrice": 161.855,
-      "stopLoss": 161.81099999999998,
-      "takeProfit": 161.955,
-      "hardStopLoss": 161.595,
-      "softStopLoss": 161.675,
-      "softStopTriggeredTime": null,
-      "spikeAvoidanceCount": 0,
-      "pipsPnL": 8,
-      "unrealizedPnL": 4000,
-      "signalReason": "Bob Volman 20EMA Pullback Breakout (押し目ブレイク) (信頼度: 90%)",
-      "highestPriceSinceEntry": 161.861,
-      "lowestPriceSinceEntry": 161.774,
-      "trailingStop": 161.81099999999998
-    }
-  ],
-  "tradeLogs": [
+      "exitTime": 1797627884852,
+      "pipsGain": 3.6,
+      "realizedPnL": 1800,
+      "commissionFee": 405,
+      "netRealizedPnL": 1395,
+      "exitReason": "TRAILING_STOP",
+      "aiAnalysis": "【決済完了: TRAILING_STOP】保有時間 10分。損益: +3.6 pips (+1,800円 / XM手数料控除後: 1,395円)。",
+      "holdingDurationMinutes": 10
+    },
+    {
+      "id": "trade_1797627884852_0c0u",
+      "pair": "USDJPY",
+      "direction": "BUY",
+      "lots": 0.5,
+      "entryPrice": 161.713,
+      "exitPrice": 161.81099999999998,
+      "entryTime": 1797625727519,
+      "exitTime": 1797627884852,
+      "pipsGain": 9.8,
+      "realizedPnL": 4900,
+      "commissionFee": 405,
+      "netRealizedPnL": 4495,
+      "exitReason": "TRAILING_STOP",
+      "aiAnalysis": "【決済完了: TRAILING_STOP】保有時間 36分。損益: +9.8 pips (+4,900円 / XM手数料控除後: 4,495円)。",
+      "holdingDurationMinutes": 36
+    },
     {
       "id": "trade_1797627144116_t2od",
       "pair": "USDJPY",
@@ -36719,17 +36710,17 @@
     }
   ],
   "metrics": {
-    "totalTrades": 2177,
-    "wins": 1272,
+    "totalTrades": 2179,
+    "wins": 1274,
     "losses": 905,
-    "winRate": 58.4,
+    "winRate": 58.5,
     "profitFactor": 1.06,
-    "totalPipsWon": 10874.5,
+    "totalPipsWon": 10887.9,
     "totalPipsLost": 10404.8,
-    "netPips": 469.7,
-    "netProfit": 329450,
+    "netPips": 483.1,
+    "netProfit": 336150,
     "maxDrawdown": 351700,
-    "maxDrawdownPercent": 24.15,
+    "maxDrawdownPercent": 24.04,
     "averageWinPips": 8.5,
     "averageLossPips": 11.5,
     "riskRewardRatio": 0.74,
@@ -36740,12 +36731,6 @@
     "maxConsecutiveLosses": 9
   },
   "equityHistory": [
-    {
-      "timestamp": 1797408031595,
-      "equity": 1286500,
-      "balance": 1286500,
-      "tradeId": "trade_1797408031595_jxop"
-    },
     {
       "timestamp": 1797409405056,
       "equity": 1291500,
@@ -37339,8 +37324,14 @@
       "equity": 1332100,
       "balance": 1328900,
       "tradeId": "trade_1797627144116_t2od"
+    },
+    {
+      "timestamp": 1797627884852,
+      "equity": 1335600,
+      "balance": 1335600,
+      "tradeId": "trade_1797627884852_2jpo"
     }
   ],
-  "lastUpdated": 1797627596919,
+  "lastUpdated": 1797627884852,
   "startedAt": 1791769904156
 }
