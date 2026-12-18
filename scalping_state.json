@@ -28,8 +28,8 @@
   "account": {
     "initialBalance": 1000000,
     "balance": 1361450,
-    "equity": 1361450,
-    "freeMargin": 1361450,
+    "equity": 1353400,
+    "freeMargin": 1273400,
     "marginLevel": 9999,
     "currency": "JPY",
     "spreadPips": 0,
@@ -43,18 +43,38 @@
       "lots": 0.5,
       "entryPrice": 161.236,
       "entryTime": 1797579975007,
-      "currentPrice": 161.236,
+      "currentPrice": 161.161,
       "stopLoss": 161.136,
       "takeProfit": 161.416,
       "hardStopLoss": 161.056,
       "softStopLoss": 161.136,
       "softStopTriggeredTime": null,
       "spikeAvoidanceCount": 0,
-      "pipsPnL": 0,
-      "unrealizedPnL": 0,
+      "pipsPnL": -7.5,
+      "unrealizedPnL": -3750,
       "signalReason": "Volman Block Breakout (ビルドアップ上方ブレイク) (信頼度: 88%)",
-      "highestPriceSinceEntry": 161.236,
-      "lowestPriceSinceEntry": 161.236
+      "highestPriceSinceEntry": 161.284,
+      "lowestPriceSinceEntry": 161.157
+    },
+    {
+      "id": "pos_1797580016036_cbi",
+      "pair": "USDJPY",
+      "direction": "BUY",
+      "lots": 0.5,
+      "entryPrice": 161.247,
+      "entryTime": 1797580016036,
+      "currentPrice": 161.161,
+      "stopLoss": 161.147,
+      "takeProfit": 161.427,
+      "hardStopLoss": 161.067,
+      "softStopLoss": 161.147,
+      "softStopTriggeredTime": null,
+      "spikeAvoidanceCount": 0,
+      "pipsPnL": -8.6,
+      "unrealizedPnL": -4300,
+      "signalReason": "Bob Volman 20EMA Pullback Breakout (押し目ブレイク) (信頼度: 90%)",
+      "highestPriceSinceEntry": 161.284,
+      "lowestPriceSinceEntry": 161.157
     }
   ],
   "tradeLogs": [
@@ -36979,6 +36999,6 @@
       "tradeId": "trade_1797579959905_xrue"
     }
   ],
-  "lastUpdated": 1797579975007,
+  "lastUpdated": 1797580712440,
   "startedAt": 1791769904156
 }
