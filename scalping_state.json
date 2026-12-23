@@ -43,15 +43,15 @@
       "lots": 0.5,
       "entryPrice": 161.634,
       "entryTime": 1797989641633,
-      "currentPrice": 161.676,
+      "currentPrice": 161.689,
       "stopLoss": 161.534,
       "takeProfit": 161.814,
       "hardStopLoss": 161.454,
       "softStopLoss": 161.534,
       "softStopTriggeredTime": null,
       "spikeAvoidanceCount": 0,
-      "pipsPnL": 4.2,
-      "unrealizedPnL": 2100,
+      "pipsPnL": 5.5,
+      "unrealizedPnL": 2750,
       "signalReason": "Volman Block Breakout (ビルドアップ上方ブレイク) (信頼度: 88%)",
       "highestPriceSinceEntry": 161.693,
       "lowestPriceSinceEntry": 161.612
@@ -63,15 +63,15 @@
       "lots": 0.5,
       "entryPrice": 161.638,
       "entryTime": 1797989671890,
-      "currentPrice": 161.676,
+      "currentPrice": 161.689,
       "stopLoss": 161.738,
       "takeProfit": 161.458,
       "hardStopLoss": 161.818,
       "softStopLoss": 161.738,
       "softStopTriggeredTime": null,
       "spikeAvoidanceCount": 0,
-      "pipsPnL": -3.8,
-      "unrealizedPnL": -1900,
+      "pipsPnL": -5.1,
+      "unrealizedPnL": -2550,
       "signalReason": "Volman Block Breakout (ビルドアップ下方ブレイク) (信頼度: 88%)",
       "highestPriceSinceEntry": 161.693,
       "lowestPriceSinceEntry": 161.612
@@ -38359,6 +38359,6 @@
       "tradeId": "trade_1797989641631_h9dk"
     }
   ],
-  "lastUpdated": 1798004001195,
+  "lastUpdated": 1798004738772,
   "startedAt": 1791769904156
 }
