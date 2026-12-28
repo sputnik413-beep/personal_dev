@@ -27,9 +27,9 @@
   },
   "account": {
     "initialBalance": 1000000,
-    "balance": 1225550,
-    "equity": 1223150,
-    "freeMargin": 1143150,
+    "balance": 1220450,
+    "equity": 1222800,
+    "freeMargin": 1182800,
     "marginLevel": 9999,
     "currency": "JPY",
     "spreadPips": 0,
@@ -37,47 +37,44 @@
   },
   "openPositions": [
     {
-      "id": "pos_1798485829072_6si",
-      "pair": "USDJPY",
-      "direction": "SELL",
-      "lots": 0.5,
-      "entryPrice": 162.612,
-      "entryTime": 1798485829072,
-      "currentPrice": 162.694,
-      "stopLoss": 162.712,
-      "takeProfit": 162.432,
-      "hardStopLoss": 162.792,
-      "softStopLoss": 162.712,
-      "softStopTriggeredTime": null,
-      "spikeAvoidanceCount": 0,
-      "pipsPnL": -8.2,
-      "unrealizedPnL": -4100,
-      "signalReason": "Bob Volman 20EMA Pullback Breakout (戻り目ブレイク) (信頼度: 94%)",
-      "highestPriceSinceEntry": 162.694,
-      "lowestPriceSinceEntry": 162.591
-    },
-    {
       "id": "pos_1798488528359_wbs",
       "pair": "USDJPY",
       "direction": "BUY",
       "lots": 0.5,
       "entryPrice": 162.66,
       "entryTime": 1798488528359,
-      "currentPrice": 162.694,
+      "currentPrice": 162.707,
       "stopLoss": 162.56,
       "takeProfit": 162.84,
       "hardStopLoss": 162.48,
       "softStopLoss": 162.56,
       "softStopTriggeredTime": null,
       "spikeAvoidanceCount": 0,
-      "pipsPnL": 3.4,
-      "unrealizedPnL": 1700,
+      "pipsPnL": 4.7,
+      "unrealizedPnL": 2350,
       "signalReason": "Bob Volman 20EMA Pullback Breakout (押し目ブレイク) (信頼度: 90%)",
-      "highestPriceSinceEntry": 162.694,
+      "highestPriceSinceEntry": 162.717,
       "lowestPriceSinceEntry": 162.658
     }
   ],
   "tradeLogs": [
+    {
+      "id": "trade_1798490088745_v9ye",
+      "pair": "USDJPY",
+      "direction": "SELL",
+      "lots": 0.5,
+      "entryPrice": 162.612,
+      "exitPrice": 162.714,
+      "entryTime": 1798485829072,
+      "exitTime": 1798490088745,
+      "pipsGain": -10.2,
+      "realizedPnL": -5100,
+      "commissionFee": 407,
+      "netRealizedPnL": -5507,
+      "exitReason": "SOFT_STOP_LOSS",
+      "aiAnalysis": "【決済完了: SOFT_STOP_LOSS [ヒゲ狩り2回吸収耐性]】保有時間 71分。損益: -10.2 pips (-5,100円 / XM手数料控除後: -5,507円)。",
+      "holdingDurationMinutes": 71
+    },
     {
       "id": "trade_1798488452739_p0xp",
       "pair": "USDJPY",
@@ -38978,17 +38975,17 @@
     }
   ],
   "metrics": {
-    "totalTrades": 2310,
+    "totalTrades": 2311,
     "wins": 1340,
-    "losses": 970,
+    "losses": 971,
     "winRate": 58,
     "profitFactor": 1.04,
     "totalPipsWon": 11395.5,
-    "totalPipsLost": 11145,
-    "netPips": 250.5,
-    "netProfit": 219850,
+    "totalPipsLost": 11155.2,
+    "netPips": 240.3,
+    "netProfit": 214750,
     "maxDrawdown": 351700,
-    "maxDrawdownPercent": 26.12,
+    "maxDrawdownPercent": 26.22,
     "averageWinPips": 8.5,
     "averageLossPips": 11.5,
     "riskRewardRatio": 0.74,
@@ -38999,12 +38996,6 @@
     "maxConsecutiveLosses": 9
   },
   "equityHistory": [
-    {
-      "timestamp": 1797851271200,
-      "equity": 1345950,
-      "balance": 1344050,
-      "tradeId": "trade_1797851271200_3w2a"
-    },
     {
       "timestamp": 1797853343596,
       "equity": 1345950,
@@ -39598,8 +39589,14 @@
       "equity": 1222500,
       "balance": 1225550,
       "tradeId": "trade_1798488452739_p0xp"
+    },
+    {
+      "timestamp": 1798490088745,
+      "equity": 1223150,
+      "balance": 1220450,
+      "tradeId": "trade_1798490088745_v9ye"
     }
   ],
-  "lastUpdated": 1798489491357,
+  "lastUpdated": 1798490239634,
   "startedAt": 1791769904156
 }
