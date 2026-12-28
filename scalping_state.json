@@ -28,14 +28,55 @@
   "account": {
     "initialBalance": 1000000,
     "balance": 1246600,
-    "equity": 1246600,
-    "freeMargin": 1246600,
+    "equity": 1250300,
+    "freeMargin": 1170300,
     "marginLevel": 9999,
     "currency": "JPY",
     "spreadPips": 0,
     "slippagePips": 0
   },
-  "openPositions": [],
+  "openPositions": [
+    {
+      "id": "pos_1798455903902_jyq",
+      "pair": "USDJPY",
+      "direction": "SELL",
+      "lots": 0.5,
+      "entryPrice": 162.754,
+      "entryTime": 1798455903902,
+      "currentPrice": 162.705,
+      "stopLoss": 162.854,
+      "takeProfit": 162.574,
+      "hardStopLoss": 162.934,
+      "softStopLoss": 162.854,
+      "softStopTriggeredTime": null,
+      "spikeAvoidanceCount": 0,
+      "pipsPnL": 4.9,
+      "unrealizedPnL": 2450,
+      "signalReason": "Volman Block Breakout (ビルドアップ下方ブレイク) (信頼度: 88%)",
+      "highestPriceSinceEntry": 162.754,
+      "lowestPriceSinceEntry": 162.705
+    },
+    {
+      "id": "pos_1798455979222_80v",
+      "pair": "USDJPY",
+      "direction": "SELL",
+      "lots": 0.5,
+      "entryPrice": 162.73,
+      "entryTime": 1798455979222,
+      "currentPrice": 162.705,
+      "stopLoss": 162.83,
+      "takeProfit": 162.55,
+      "hardStopLoss": 162.91,
+      "softStopLoss": 162.83,
+      "softStopTriggeredTime": null,
+      "spikeAvoidanceCount": 0,
+      "pipsPnL": 2.5,
+      "unrealizedPnL": 1250,
+      "signalReason": "Bob Volman 20EMA Pullback Breakout (戻り目ブレイク) (信頼度: 94%)",
+      "highestPriceSinceEntry": 162.736,
+      "lowestPriceSinceEntry": 162.705
+    }
+  ],
   "tradeLogs": [
     {
       "id": "trade_1798454741573_z13n",
@@ -38699,17 +38740,17 @@
     }
   ],
   "metrics": {
-    "totalTrades": 2295,
+    "totalTrades": 2296,
     "wins": 1334,
-    "losses": 961,
+    "losses": 962,
     "winRate": 58.1,
     "profitFactor": 1.04,
     "totalPipsWon": 11342.2,
-    "totalPipsLost": 11037.1,
-    "netPips": 305.1,
-    "netProfit": 247150,
+    "totalPipsLost": 11049.6,
+    "netPips": 292.6,
+    "netProfit": 240900,
     "maxDrawdown": 351700,
-    "maxDrawdownPercent": 25.6,
+    "maxDrawdownPercent": 25.72,
     "averageWinPips": 8.5,
     "averageLossPips": 11.5,
     "riskRewardRatio": 0.74,
@@ -39321,6 +39362,6 @@
       "tradeId": "trade_1798454741573_z13n"
     }
   ],
-  "lastUpdated": 1798454741573,
+  "lastUpdated": 1798456069831,
   "startedAt": 1791769904156
 }
