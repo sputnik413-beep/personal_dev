@@ -49,12 +49,12 @@
       "hardStopLoss": 162.528,
       "softStopLoss": 162.608,
       "softStopTriggeredTime": null,
-      "spikeAvoidanceCount": 0,
+      "spikeAvoidanceCount": 1,
       "pipsPnL": -3.9,
       "unrealizedPnL": -1950,
       "signalReason": "Volman Block Breakout (ビルドアップ上方ブレイク) (信頼度: 88%)",
       "highestPriceSinceEntry": 162.768,
-      "lowestPriceSinceEntry": 162.634
+      "lowestPriceSinceEntry": 162.603
     }
   ],
   "tradeLogs": [
@@ -39614,6 +39614,6 @@
       "tradeId": "trade_1798495204184_33tj"
     }
   ],
-  "lastUpdated": 1798495445630,
+  "lastUpdated": 1798496185312,
   "startedAt": 1791769904156
 }
