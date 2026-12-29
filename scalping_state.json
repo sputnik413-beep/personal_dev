@@ -35,7 +35,28 @@
     "spreadPips": 0,
     "slippagePips": 0
   },
-  "openPositions": [],
+  "openPositions": [
+    {
+      "id": "pos_1798563935267_zel",
+      "pair": "USDJPY",
+      "direction": "SELL",
+      "lots": 0.5,
+      "entryPrice": 162.695,
+      "entryTime": 1798563935267,
+      "currentPrice": 162.695,
+      "stopLoss": 162.795,
+      "takeProfit": 162.515,
+      "hardStopLoss": 162.875,
+      "softStopLoss": 162.795,
+      "softStopTriggeredTime": null,
+      "spikeAvoidanceCount": 0,
+      "pipsPnL": 0,
+      "unrealizedPnL": 0,
+      "signalReason": "Volman Block Breakout (ビルドアップ下方ブレイク) (信頼度: 88%)",
+      "highestPriceSinceEntry": 162.695,
+      "lowestPriceSinceEntry": 162.695
+    }
+  ],
   "tradeLogs": [
     {
       "id": "trade_1798560664579_gp6p",
@@ -39831,6 +39852,6 @@
       "tradeId": "trade_1798560664579_gp6p"
     }
   ],
-  "lastUpdated": 1798560664579,
+  "lastUpdated": 1798563935267,
   "startedAt": 1791769904156
 }
