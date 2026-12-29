@@ -28,8 +28,8 @@
   "account": {
     "initialBalance": 1000000,
     "balance": 1217250,
-    "equity": 1212650,
-    "freeMargin": 1132650,
+    "equity": 1211250,
+    "freeMargin": 1131250,
     "marginLevel": 9999,
     "currency": "JPY",
     "spreadPips": 0,
@@ -43,17 +43,17 @@
       "lots": 0.5,
       "entryPrice": 162.695,
       "entryTime": 1798563935267,
-      "currentPrice": 162.735,
+      "currentPrice": 162.749,
       "stopLoss": 162.795,
       "takeProfit": 162.515,
       "hardStopLoss": 162.875,
       "softStopLoss": 162.795,
       "softStopTriggeredTime": null,
       "spikeAvoidanceCount": 0,
-      "pipsPnL": -4,
-      "unrealizedPnL": -2000,
+      "pipsPnL": -5.4,
+      "unrealizedPnL": -2700,
       "signalReason": "Volman Block Breakout (ビルドアップ下方ブレイク) (信頼度: 88%)",
-      "highestPriceSinceEntry": 162.744,
+      "highestPriceSinceEntry": 162.752,
       "lowestPriceSinceEntry": 162.672
     },
     {
@@ -63,17 +63,17 @@
       "lots": 0.5,
       "entryPrice": 162.683,
       "entryTime": 1798564133197,
-      "currentPrice": 162.735,
+      "currentPrice": 162.749,
       "stopLoss": 162.783,
       "takeProfit": 162.503,
       "hardStopLoss": 162.863,
       "softStopLoss": 162.783,
       "softStopTriggeredTime": null,
       "spikeAvoidanceCount": 0,
-      "pipsPnL": -5.2,
-      "unrealizedPnL": -2600,
+      "pipsPnL": -6.6,
+      "unrealizedPnL": -3300,
       "signalReason": "Volman Block Breakout (ビルドアップ下方ブレイク) (信頼度: 88%)",
-      "highestPriceSinceEntry": 162.744,
+      "highestPriceSinceEntry": 162.752,
       "lowestPriceSinceEntry": 162.672
     }
   ],
@@ -39872,6 +39872,6 @@
       "tradeId": "trade_1798560664579_gp6p"
     }
   ],
-  "lastUpdated": 1798574362047,
+  "lastUpdated": 1798575107072,
   "startedAt": 1791769904156
 }
