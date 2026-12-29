@@ -28,8 +28,8 @@
   "account": {
     "initialBalance": 1000000,
     "balance": 1219900,
-    "equity": 1227000,
-    "freeMargin": 1147000,
+    "equity": 1229600,
+    "freeMargin": 1149600,
     "marginLevel": 9999,
     "currency": "JPY",
     "spreadPips": 0,
@@ -43,18 +43,19 @@
       "lots": 0.5,
       "entryPrice": 162.653,
       "entryTime": 1798531429770,
-      "currentPrice": 162.696,
-      "stopLoss": 162.553,
+      "currentPrice": 162.722,
+      "stopLoss": 162.69299999999998,
       "takeProfit": 162.833,
       "hardStopLoss": 162.473,
       "softStopLoss": 162.553,
       "softStopTriggeredTime": null,
       "spikeAvoidanceCount": 1,
-      "pipsPnL": 4.3,
-      "unrealizedPnL": 2150,
+      "pipsPnL": 6.9,
+      "unrealizedPnL": 3450,
       "signalReason": "Bob Volman 20EMA Pullback Breakout (押し目ブレイク) (信頼度: 90%)",
-      "highestPriceSinceEntry": 162.698,
-      "lowestPriceSinceEntry": 162.55
+      "highestPriceSinceEntry": 162.743,
+      "lowestPriceSinceEntry": 162.55,
+      "trailingStop": 162.69299999999998
     },
     {
       "id": "pos_1798532937806_ly5",
@@ -63,19 +64,19 @@
       "lots": 0.5,
       "entryPrice": 162.597,
       "entryTime": 1798532937806,
-      "currentPrice": 162.696,
-      "stopLoss": 162.648,
+      "currentPrice": 162.722,
+      "stopLoss": 162.69299999999998,
       "takeProfit": 162.777,
       "hardStopLoss": 162.417,
       "softStopLoss": 162.497,
       "softStopTriggeredTime": null,
       "spikeAvoidanceCount": 0,
-      "pipsPnL": 9.9,
-      "unrealizedPnL": 4950,
+      "pipsPnL": 12.5,
+      "unrealizedPnL": 6250,
       "signalReason": "Bob Volman 20EMA Pullback Breakout (押し目ブレイク) (信頼度: 90%)",
-      "highestPriceSinceEntry": 162.698,
+      "highestPriceSinceEntry": 162.743,
       "lowestPriceSinceEntry": 162.587,
-      "trailingStop": 162.648
+      "trailingStop": 162.69299999999998
     }
   ],
   "tradeLogs": [
@@ -39805,6 +39806,6 @@
       "tradeId": "trade_1798532771194_ehpp"
     }
   ],
-  "lastUpdated": 1798536459119,
+  "lastUpdated": 1798537199454,
   "startedAt": 1791769904156
 }
