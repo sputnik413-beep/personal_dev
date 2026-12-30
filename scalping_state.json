@@ -28,8 +28,8 @@
   "account": {
     "initialBalance": 1000000,
     "balance": 1260250,
-    "equity": 1270400,
-    "freeMargin": 1190400,
+    "equity": 1270900,
+    "freeMargin": 1190900,
     "marginLevel": 9999,
     "currency": "JPY",
     "spreadPips": 0,
@@ -43,19 +43,19 @@
       "lots": 0.5,
       "entryPrice": 162.562,
       "entryTime": 1798636487285,
-      "currentPrice": 162.439,
-      "stopLoss": 162.473,
+      "currentPrice": 162.434,
+      "stopLoss": 162.447,
       "takeProfit": 162.382,
       "hardStopLoss": 162.742,
       "softStopLoss": 162.662,
       "softStopTriggeredTime": null,
       "spikeAvoidanceCount": 0,
-      "pipsPnL": 12.3,
-      "unrealizedPnL": 6150,
+      "pipsPnL": 12.8,
+      "unrealizedPnL": 6400,
       "signalReason": "Volman Block Breakout (ビルドアップ下方ブレイク) (信頼度: 88%)",
       "highestPriceSinceEntry": 162.566,
-      "lowestPriceSinceEntry": 162.423,
-      "trailingStop": 162.473
+      "lowestPriceSinceEntry": 162.397,
+      "trailingStop": 162.447
     },
     {
       "id": "pos_1798637243635_mvd",
@@ -64,19 +64,19 @@
       "lots": 0.5,
       "entryPrice": 162.519,
       "entryTime": 1798637243635,
-      "currentPrice": 162.439,
-      "stopLoss": 162.473,
+      "currentPrice": 162.434,
+      "stopLoss": 162.447,
       "takeProfit": 162.339,
       "hardStopLoss": 162.699,
       "softStopLoss": 162.619,
       "softStopTriggeredTime": null,
       "spikeAvoidanceCount": 0,
-      "pipsPnL": 8,
-      "unrealizedPnL": 4000,
+      "pipsPnL": 8.5,
+      "unrealizedPnL": 4250,
       "signalReason": "Bob Volman 20EMA Pullback Breakout (戻り目ブレイク) (信頼度: 94%)",
       "highestPriceSinceEntry": 162.537,
-      "lowestPriceSinceEntry": 162.423,
-      "trailingStop": 162.473
+      "lowestPriceSinceEntry": 162.397,
+      "trailingStop": 162.447
     }
   ],
   "tradeLogs": [
@@ -40231,6 +40231,6 @@
       "tradeId": "trade_1798637183104_qy5m"
     }
   ],
-  "lastUpdated": 1798639581957,
+  "lastUpdated": 1798640321168,
   "startedAt": 1791769904156
 }
