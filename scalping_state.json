@@ -27,38 +27,33 @@
   },
   "account": {
     "initialBalance": 1000000,
-    "balance": 1285550,
-    "equity": 1289450,
-    "freeMargin": 1249450,
+    "balance": 1288200,
+    "equity": 1288200,
+    "freeMargin": 1288200,
     "marginLevel": 9999,
     "currency": "JPY",
     "spreadPips": 0,
     "slippagePips": 0
   },
-  "openPositions": [
+  "openPositions": [],
+  "tradeLogs": [
     {
-      "id": "pos_1798642220515_zcj",
+      "id": "trade_1798645154932_sjuf",
       "pair": "USDJPY",
       "direction": "SELL",
       "lots": 0.5,
       "entryPrice": 162.33,
+      "exitPrice": 162.27700000000002,
       "entryTime": 1798642220515,
-      "currentPrice": 162.252,
-      "stopLoss": 162.286,
-      "takeProfit": 162.15,
-      "hardStopLoss": 162.51,
-      "softStopLoss": 162.43,
-      "softStopTriggeredTime": null,
-      "spikeAvoidanceCount": 0,
-      "pipsPnL": 7.8,
-      "unrealizedPnL": 3900,
-      "signalReason": "Volman Block Breakout (ビルドアップ下方ブレイク) (信頼度: 88%)",
-      "highestPriceSinceEntry": 162.385,
-      "lowestPriceSinceEntry": 162.236,
-      "trailingStop": 162.286
-    }
-  ],
-  "tradeLogs": [
+      "exitTime": 1798645154932,
+      "pipsGain": 5.3,
+      "realizedPnL": 2650,
+      "commissionFee": 406,
+      "netRealizedPnL": 2244,
+      "exitReason": "TRAILING_STOP",
+      "aiAnalysis": "【決済完了: TRAILING_STOP】保有時間 49分。損益: +5.3 pips (+2,650円 / XM手数料控除後: 2,244円)。",
+      "holdingDurationMinutes": 49
+    },
     {
       "id": "trade_1798644258579_sjrv",
       "pair": "USDJPY",
@@ -39656,17 +39651,17 @@
     }
   ],
   "metrics": {
-    "totalTrades": 2351,
-    "wins": 1369,
+    "totalTrades": 2352,
+    "wins": 1370,
     "losses": 982,
     "winRate": 58.2,
     "profitFactor": 1.05,
-    "totalPipsWon": 11647.3,
+    "totalPipsWon": 11652.6,
     "totalPipsLost": 11276.8,
-    "netPips": 370.5,
-    "netProfit": 279850,
+    "netPips": 375.8,
+    "netProfit": 282500,
     "maxDrawdown": 351700,
-    "maxDrawdownPercent": 25,
+    "maxDrawdownPercent": 24.96,
     "averageWinPips": 8.5,
     "averageLossPips": 11.5,
     "riskRewardRatio": 0.74,
@@ -39677,12 +39672,6 @@
     "maxConsecutiveLosses": 9
   },
   "equityHistory": [
-    {
-      "timestamp": 1798042644779,
-      "equity": 1267750,
-      "balance": 1272550,
-      "tradeId": "trade_1798042644779_5w1c"
-    },
     {
       "timestamp": 1798047839174,
       "equity": 1271850,
@@ -40276,8 +40265,14 @@
       "equity": 1285500,
       "balance": 1285550,
       "tradeId": "trade_1798644258579_sjrv"
+    },
+    {
+      "timestamp": 1798645154932,
+      "equity": 1288200,
+      "balance": 1288200,
+      "tradeId": "trade_1798645154932_sjuf"
     }
   ],
-  "lastUpdated": 1798644786866,
+  "lastUpdated": 1798645154932,
   "startedAt": 1791769904156
 }
