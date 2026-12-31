@@ -27,9 +27,9 @@
   },
   "account": {
     "initialBalance": 1000000,
-    "balance": 1271650,
-    "equity": 1263600,
-    "freeMargin": 1183600,
+    "balance": 1266350,
+    "equity": 1263300,
+    "freeMargin": 1183300,
     "marginLevel": 9999,
     "currency": "JPY",
     "spreadPips": 0,
@@ -43,41 +43,58 @@
       "lots": 0.5,
       "entryPrice": 162.295,
       "entryTime": 1798678492634,
-      "currentPrice": 162.371,
+      "currentPrice": 162.374,
       "stopLoss": 162.395,
       "takeProfit": 162.115,
       "hardStopLoss": 162.475,
       "softStopLoss": 162.395,
       "softStopTriggeredTime": null,
-      "spikeAvoidanceCount": 0,
-      "pipsPnL": -7.6,
-      "unrealizedPnL": -3800,
+      "spikeAvoidanceCount": 2,
+      "pipsPnL": -7.9,
+      "unrealizedPnL": -3950,
       "signalReason": "Bob Volman 20EMA Pullback Breakout (戻り目ブレイク) (信頼度: 90%)",
-      "highestPriceSinceEntry": 162.386,
+      "highestPriceSinceEntry": 162.403,
       "lowestPriceSinceEntry": 162.219
     },
     {
-      "id": "pos_1798680349041_el9",
+      "id": "pos_1798685125913_xhi",
+      "pair": "USDJPY",
+      "direction": "SELL",
+      "lots": 0.5,
+      "entryPrice": 162.392,
+      "entryTime": 1798685125913,
+      "currentPrice": 162.374,
+      "stopLoss": 162.492,
+      "takeProfit": 162.212,
+      "hardStopLoss": 162.572,
+      "softStopLoss": 162.492,
+      "softStopTriggeredTime": null,
+      "spikeAvoidanceCount": 0,
+      "pipsPnL": 1.8,
+      "unrealizedPnL": 900,
+      "signalReason": "Bob Volman 20EMA Pullback Breakout (戻り目ブレイク) (信頼度: 94%)",
+      "highestPriceSinceEntry": 162.403,
+      "lowestPriceSinceEntry": 162.361
+    }
+  ],
+  "tradeLogs": [
+    {
+      "id": "trade_1798685125912_q832",
       "pair": "USDJPY",
       "direction": "SELL",
       "lots": 0.5,
       "entryPrice": 162.286,
+      "exitPrice": 162.392,
       "entryTime": 1798680349041,
-      "currentPrice": 162.371,
-      "stopLoss": 162.386,
-      "takeProfit": 162.106,
-      "hardStopLoss": 162.466,
-      "softStopLoss": 162.386,
-      "softStopTriggeredTime": null,
-      "spikeAvoidanceCount": 1,
-      "pipsPnL": -8.5,
-      "unrealizedPnL": -4250,
-      "signalReason": "Bob Volman 20EMA Pullback Breakout (戻り目ブレイク) (信頼度: 90%)",
-      "highestPriceSinceEntry": 162.386,
-      "lowestPriceSinceEntry": 162.262
-    }
-  ],
-  "tradeLogs": [
+      "exitTime": 1798685125912,
+      "pipsGain": -10.6,
+      "realizedPnL": -5300,
+      "commissionFee": 406,
+      "netRealizedPnL": -5706,
+      "exitReason": "SOFT_STOP_LOSS",
+      "aiAnalysis": "【決済完了: SOFT_STOP_LOSS [ヒゲ狩り1回吸収耐性]】保有時間 80分。損益: -10.6 pips (-5,300円 / XM手数料控除後: -5,706円)。",
+      "holdingDurationMinutes": 80
+    },
     {
       "id": "trade_1798680333950_przu",
       "pair": "USDJPY",
@@ -39845,17 +39862,17 @@
     }
   ],
   "metrics": {
-    "totalTrades": 2361,
+    "totalTrades": 2362,
     "wins": 1373,
-    "losses": 988,
-    "winRate": 58.2,
+    "losses": 989,
+    "winRate": 58.1,
     "profitFactor": 1.04,
     "totalPipsWon": 11683.7,
-    "totalPipsLost": 11341,
-    "netPips": 342.7,
-    "netProfit": 265950,
+    "totalPipsLost": 11351.6,
+    "netPips": 332.1,
+    "netProfit": 260650,
     "maxDrawdown": 351700,
-    "maxDrawdownPercent": 25.25,
+    "maxDrawdownPercent": 25.35,
     "averageWinPips": 8.5,
     "averageLossPips": 11.5,
     "riskRewardRatio": 0.74,
@@ -39866,12 +39883,6 @@
     "maxConsecutiveLosses": 9
   },
   "equityHistory": [
-    {
-      "timestamp": 1798078345600,
-      "equity": 1273000,
-      "balance": 1269600,
-      "tradeId": "trade_1798078345600_ak1r"
-    },
     {
       "timestamp": 1798087716375,
       "equity": 1262600,
@@ -40465,8 +40476,14 @@
       "equity": 1272550,
       "balance": 1271650,
       "tradeId": "trade_1798680333950_przu"
+    },
+    {
+      "timestamp": 1798685125912,
+      "equity": 1261500,
+      "balance": 1266350,
+      "tradeId": "trade_1798685125912_q832"
     }
   ],
-  "lastUpdated": 1798684855070,
+  "lastUpdated": 1798685593398,
   "startedAt": 1791769904156
 }
